@@ -1,0 +1,31 @@
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+.coverage
+coverage.json
+htmlcov/
+data/raw/
+data/external/
+data/derived/
+artifacts/phase0/cache/
+artifacts/phase0/tmp/
+artifacts/phase0/*.log
+artifacts/phase0b/*.log
+artifacts/phase0b/tmp/
+
+# Lawfully acquired real-data audit bundles can contain record-level derived
+# worker traces. Public artifacts retain aggregate tables, figures, and hashes.
+evaluation/multipref/audit/
+evaluation/multipref/secondary_helpful/
+evaluation/multipref/secondary_truthful/
+evaluation/multipref/secondary_harmless/
+evaluation/webcrowd25k/peer_audit/
+evaluation/webcrowd25k/reference_audit/
+examples/output/
+
+site/
+dist/
+tmp/

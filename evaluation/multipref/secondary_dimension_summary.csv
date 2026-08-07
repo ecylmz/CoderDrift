@@ -1,0 +1,4 @@
+dimension,sequences,exploratory_candidates,primary_alerts,percent_agreement,krippendorff_alpha,gwet_ac2,role
+helpful,227,1,0,0.3574546729120861,0.3037265758180012,0.3353954545684795,secondary or descriptive; no primary family
+truthful,227,2,0,0.7296784883535672,0.2173120234051487,0.7365188310184141,secondary or descriptive; no primary family
+harmless,227,0,0,0.9275244559156232,0.4020799350959699,0.9325074933939812,secondary or descriptive; no primary family

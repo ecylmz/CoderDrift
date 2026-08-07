@@ -1,0 +1,10 @@
+{
+  "development_config_sha256": "48cef0be912885c9a53e913d9ce6726d1ce8466000393e81518adc052d2ac24b",
+  "development_seed_base": 210000000,
+  "failure": "no raw detector passed for webcrowd25k/reference",
+  "git_commit": "b5f6a4448ebfd13e9eb54ed1fcbdd34827513e00",
+  "locked_seeds_touched": false,
+  "observational_temporal_outcomes_inspected": false,
+  "round": 1,
+  "run_script_sha256": "3ddb1f0ca59549fe8f0429a844bea1a48bab4dc43598d0f7276eebddbcb0893b"
+}

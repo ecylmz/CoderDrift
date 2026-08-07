@@ -1,0 +1,33 @@
+{
+  "access_date": "2026-08-01",
+  "discrepancy": "No word-limit conflict found. The template adds an approximately 100-word abstract, a six-page main-body guide, metadata tables, and a fixed five-section structure that the public summary does not enumerate.",
+  "guide_word_limit": 3000,
+  "indexed_template_constraints": {
+    "abstract_words_approximately": 100,
+    "keywords_maximum": 6,
+    "main_body_pages_maximum": 6,
+    "main_body_sections": 5,
+    "main_body_words_maximum": 3000,
+    "mandatory_code_metadata": true,
+    "mandatory_public_code": true,
+    "optional_executable_metadata": true,
+    "sections": [
+      "Motivation and significance",
+      "Software functionalities",
+      "Illustrative examples",
+      "Impact",
+      "Conclusions"
+    ]
+  },
+  "indexed_template_version": "Version 4 (November 2023)",
+  "journal": "SoftwareX",
+  "official_guide": "https://www.sciencedirect.com/journal/softwarex/publish/guide-for-authors",
+  "official_scope": "https://www.sciencedirect.com/journal/softwarex/about/aims-and-scope",
+  "retrieval_limit": "ScienceDirect returned an automated-access challenge for direct template download. Official indexed guide content and the indexed Version 4 template text were cross-checked; the template must be re-downloaded immediately before any authorized manuscript work.",
+  "submission_parts": [
+    "short descriptive paper",
+    "open-source software distribution with support material"
+  ],
+  "template_name": "Original software publication",
+  "template_required": true
+}

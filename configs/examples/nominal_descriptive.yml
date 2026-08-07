@@ -1,0 +1,15 @@
+data: ../../examples/data/nominal_stable.csv
+dataset_role: synthetic_tutorial
+label_type: nominal
+label_order:
+  - reject
+  - accept
+ordering: sequence
+dimension: overall
+requested_mode: descriptive
+evidence_channel: peer
+output_dir: examples/output/nominal_descriptive
+batch_size: 25
+rolling_window: 30
+rolling_step: 5
+random_seed: 20260807

@@ -1,0 +1,10 @@
+{
+  "coordinator_peak_memory_mb": 14.354156494140625,
+  "evaluations_per_second": 717.209340680321,
+  "measurement_note": "engineering measurement; timing is not a deterministic scientific result",
+  "replicates_per_cell": 100,
+  "sequence_evaluations": 19200,
+  "stress_cells": 192,
+  "wall_seconds": 26.770426583942026,
+  "workers": 10
+}

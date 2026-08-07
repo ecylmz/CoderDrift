@@ -1,0 +1,7 @@
+cell_id,n,raw_pelt_recall,final_policy_recall,median_normalized_location_error,median_observed_metric_delta,mean_observed_metric_delta
+webcrowd25k_peer_n500_latent_0.30,500,0.94,0.916,0.0,0.086,0.0860426666666666
+webcrowd25k_peer_n500_latent_0.45,500,1.0,1.0,0.0,0.1285,0.12849
+webcrowd25k_binary_reference_n250_latent_0.30,250,0.903,0.897,0.02,0.272,0.269472
+webcrowd25k_binary_reference_n250_latent_0.45,250,1.0,1.0,0.0,0.408,0.4078800000000001
+multipref_peer_n250_latent_0.30,250,0.9066666666666666,0.88,0.02,0.0680579710144927,
+multipref_peer_n250_latent_0.45,250,1.0,1.0,0.0,0.096,

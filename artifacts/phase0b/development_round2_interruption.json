@@ -1,0 +1,13 @@
+{
+  "development_only": true,
+  "development_seed_base": 210000000,
+  "interruption_reason_code": "prelock_transport_implementation_correction",
+  "locked_seeds_touched": false,
+  "observational_temporal_outcomes_inspected": false,
+  "output_rows_produced": 0,
+  "superseded_basis_commit": "15b509f6f6da3ee1dc71c5307c0a3427d428f97f",
+  "superseding_development_config_sha256": "15e62aea189b06e58096f1bdf95901210785776003d9739892e115160c28a810",
+  "superseding_simulation_sha256": "c0458188a0ec39a5ee56a4f325f021b3af3fdef6208c5b7fc84e02f64837efab",
+  "superseding_transport_runner_sha256": "02b328298c0b421a2f8f892ffa55d3d85c20428cc374b201066aeb67c0264990",
+  "transport_template_sha256": "509d64d0a43d60e5fab31c878d9c73b5681480189fb1751e6693e69b867345cb"
+}

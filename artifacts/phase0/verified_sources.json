@@ -1,0 +1,131 @@
+{
+  "access_date": "2026-08-01",
+  "sources": [
+    {
+      "citation": "Elsevier. SoftwareX Guide for Authors.",
+      "doi": "",
+      "evidence_type": "Official publisher guidance",
+      "id": "softwarex-guide",
+      "limitation": "Direct automated template download was blocked by an access challenge.",
+      "supports": "Venue scope, 3,000-word limit, open-source distribution, required original-software template and public code archiving.",
+      "url": "https://www.sciencedirect.com/journal/softwarex/publish/guide-for-authors"
+    },
+    {
+      "citation": "Elsevier. SoftwareX Aims and Scope.",
+      "doi": "",
+      "evidence_type": "Official publisher guidance",
+      "id": "softwarex-scope",
+      "limitation": "Publisher page is dynamically served.",
+      "supports": "Scientific relevance, inspection, validation, reuse, impact, and cross-domain positioning.",
+      "url": "https://www.sciencedirect.com/journal/softwarex/about/aims-and-scope"
+    },
+    {
+      "citation": "Miranda et al. (2025). Hybrid Preferences: Learning to Route Instances for Human vs. AI Feedback. ACL 2025, 7162-7200.",
+      "doi": "10.18653/v1/2025.acl-long.355",
+      "evidence_type": "Peer-reviewed primary publication",
+      "id": "multipref-paper",
+      "limitation": "Longitudinal workload suitability was established from the archive, not the paper.",
+      "supports": "Peer-reviewed association, 10K MultiPref instances, human and LM preference annotations.",
+      "url": "https://aclanthology.org/2025.acl-long.355/"
+    },
+    {
+      "citation": "Allen Institute for AI. MultiPref dataset, revision 12910233a0238a997ebe425656e9dfed7b0ff031.",
+      "doi": "10.57967/hf/3102",
+      "evidence_type": "Pinned primary dataset and card",
+      "id": "multipref-data",
+      "limitation": "Contains prompt/response text that is not reproduced in artifacts.",
+      "supports": "ODC-By identifier, evaluator IDs, submission timestamps, five-level preferences, four annotations per comparison.",
+      "url": "https://huggingface.co/datasets/allenai/multipref"
+    },
+    {
+      "citation": "University of Texas at Austin. WebCrowd25K official dataset and archive.",
+      "doi": "",
+      "evidence_type": "Official dataset page and archive",
+      "id": "webcrowd-data",
+      "limitation": "License statement is 'research use only' and does not grant raw redistribution.",
+      "supports": "Hashed worker IDs, five judgments per selected item, external TREC labels, behavioral subset, archive download.",
+      "url": "https://ir.ischool.utexas.edu/webcrowd25k/"
+    },
+    {
+      "citation": "Goyal et al. (2018). Your Behavior Signals Your Reliability. HCOMP 6(1), 41-49.",
+      "doi": "10.1609/hcomp.v6i1.13331",
+      "evidence_type": "Peer-reviewed primary publication",
+      "id": "webcrowd-paper",
+      "limitation": "Uses binary reference comparison rather than an ordinal cross-scale mapping.",
+      "supports": "Four-level crowd labels, published binary collapse against TREC, workers did not see expert labels, 3,984-item behavioral subset.",
+      "url": "https://ojs.aaai.org/index.php/HCOMP/article/view/13331"
+    },
+    {
+      "citation": "Collins-Thompson et al. (2015). TREC 2014 Web Track overview and judgments.",
+      "doi": "",
+      "evidence_type": "Official NIST/TREC documentation",
+      "id": "trec-2014",
+      "limitation": "External assessor labels remain judgments, not infallible truth.",
+      "supports": "2014 Web Track design and six-point expert-assessor relevance scale provenance.",
+      "url": "https://pages.nist.gov/trec-browser/trec23/web/overview/"
+    },
+    {
+      "citation": "Goehring (2024). ura: Monitoring Rater Reliability, version 1.0.1.",
+      "doi": "10.32614/CRAN.package.ura",
+      "evidence_type": "Official package documentation and source",
+      "id": "ura",
+      "limitation": "No temporal change-point functionality.",
+      "supports": "Overall IRR and rater-versus-team agreement functionality.",
+      "url": "https://cran.r-project.org/package=ura"
+    },
+    {
+      "citation": "Gwet. irrCAC: Chance-Corrected Agreement Coefficients, version 1.4.",
+      "doi": "10.32614/CRAN.package.irrCAC",
+      "evidence_type": "Official package documentation and source",
+      "id": "irrcac",
+      "limitation": "Static coefficient package, not temporal auditing.",
+      "supports": "AC1/AC2, kappa, alpha and weighted agreement implementations.",
+      "url": "https://cran.r-project.org/package=irrCAC"
+    },
+    {
+      "citation": "Datavyu. User Guide: coding workflow and reliability guidance.",
+      "doi": "",
+      "evidence_type": "Official software guidance",
+      "id": "datavyu",
+      "limitation": "Guidance is procedural and does not calibrate alerts.",
+      "supports": "Intermittent reliability checks and disagreement review to limit coder drift.",
+      "url": "https://datavyu.org/docs/user-guide.pdf"
+    },
+    {
+      "citation": "Henry (2026). Enhancing Replicability and Reproducibility in Observational-Coding Research: A Tutorial in R.",
+      "doi": "10.1177/25152459261424726",
+      "evidence_type": "Peer-reviewed tutorial and OSF materials",
+      "id": "henry-2026",
+      "limitation": "Does not offer calibrated breakpoint or familywise analysis.",
+      "supports": "Periodic reliability checks, agreement matrices, simulated drift illustration, open materials.",
+      "url": "https://journals.sagepub.com/doi/10.1177/25152459261424726"
+    },
+    {
+      "citation": "Hait (2026). DecisionDrift, version 0.1.0.",
+      "doi": "10.32614/CRAN.package.DecisionDrift",
+      "evidence_type": "Official package documentation and source",
+      "id": "decisiondrift",
+      "limitation": "Not annotation-specific and lacks the peer/reference calibrated bundle.",
+      "supports": "Temporal repeated-binary-decision trends, change points, robustness, and composition sensitivity.",
+      "url": "https://cran.r-project.org/package=DecisionDrift"
+    },
+    {
+      "citation": "Killick, Fearnhead, and Eckley (2012). Optimal detection of changepoints with a linear computational cost. JASA 107(500), 1590-1598.",
+      "doi": "10.1080/01621459.2012.737745",
+      "evidence_type": "Primary methodological publication",
+      "id": "pelt",
+      "limitation": "Does not by itself define CoderDrift's multiplicity policy.",
+      "supports": "PELT algorithm and exact penalized change-point optimization.",
+      "url": "https://doi.org/10.1080/01621459.2012.737745"
+    },
+    {
+      "citation": "Huskova and Kirch (2008). Bootstrapping confidence intervals for the change-point of time series. JTSA 29(6), 947-972.",
+      "doi": "10.1111/j.1467-9892.2008.00589.x",
+      "evidence_type": "Primary methodological publication",
+      "id": "breakpoint-bootstrap",
+      "limitation": "Phase 0 must empirically validate behavior for its bounded annotation sequences.",
+      "supports": "Block bootstrap of an estimated centered error sequence for change-point location.",
+      "url": "https://doi.org/10.1111/j.1467-9892.2008.00589.x"
+    }
+  ]
+}

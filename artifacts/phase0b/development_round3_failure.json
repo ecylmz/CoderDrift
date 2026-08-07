@@ -1,0 +1,13 @@
+{
+  "candidate_rows": 48,
+  "development_config_sha256": "2765b79abe59135751b2251b2a81808d7e7901500115ccf7cd5c3c90e875564c",
+  "development_seed_base": 1000000210000000000,
+  "failure_reason_code": "no_webcrowd25k_reference_detector_met_family_margin",
+  "failure_table": "artifacts/phase0b/development_round3_failure.csv",
+  "failure_table_sha256": "ae0c0406308e8c0d882fa3f97cf2ed040abd13f0db88dc20526dd093e8ef44f5",
+  "locked_seeds_touched": false,
+  "observational_temporal_outcomes_inspected": false,
+  "run_basis_commit": "c23033db4925f3ca8890333fbf44a8d5d74f50cd",
+  "run_script_sha256": "c743a280b82529e3d670087e1a0a569b31fc87c87f1945e94e6493ca7c09c36e",
+  "selected_policy_produced": false
+}

@@ -1,0 +1,50 @@
+{
+  "block_length_rules": ["fixed_10", "cube_root_bounded", "square_root_bounded"],
+  "candidate_effect_thresholds": [0.04, 0.06],
+  "candidate_penalty_multipliers": [0.04, 0.05, 0.06, 0.07, 0.08, 0.10, 0.12, 0.15],
+  "candidate_penalty_multipliers_by_channel": {
+    "multipref_peer": [0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.10, 0.12, 0.15],
+    "webcrowd25k_peer": [0.04, 0.05, 0.06, 0.07, 0.08, 0.10, 0.12, 0.15],
+    "webcrowd25k_reference": [
+      0.04,
+      0.05,
+      0.06,
+      0.07,
+      0.08,
+      0.10,
+      0.12,
+      0.15,
+      0.20,
+      0.30,
+      0.40,
+      0.50,
+      0.60,
+      0.70,
+      0.80,
+      1.00
+    ]
+  },
+  "candidate_support_thresholds": [0.60, 0.70, 0.80],
+  "development_positive_replicates": 120,
+  "development_seed_base": 1000000210000000000,
+  "development_stable_studies": 800,
+  "development_round": 4,
+  "round_2_rationale": "Round 1 found no binary-reference detector meeting the prespecified WebCrowd25K development family margin. Round 2 retains every prior candidate and expands only the conservative penalty range before any locked seed is touched.",
+  "round_3_rationale": "A pre-lock seed audit found that additive offsets from the original low development base could enter the prospective locked numerical range. Round 3 changes only the seed namespace and uses the corrected transport implementation; candidates and selection criteria are unchanged.",
+  "round_4_rationale": "Round 3 found no controlled binary-reference detector and inadequate delta_error_0.30 recall for the best controlled MultiPref peer detector. A separate binary-reference pilot identified penalties 0.40-0.50 as plausible. Round 4 retains all prior candidates, adds lower MultiPref peer penalties 0.01-0.03 and binary-reference penalties 0.20-1.00, and leaves every selection requirement unchanged.",
+  "effects": [0.20, 0.30, 0.45],
+  "family_sizes": [28, 50, 64],
+  "lengths": [100, 250, 500],
+  "minimum_sequence_length": 250,
+  "prior_raw_candidate_artifact": "artifacts/phase0b/development_round3_failure.csv",
+  "prior_raw_candidate_sha256": "ae0c0406308e8c0d882fa3f97cf2ed040abd13f0db88dc20526dd093e8ef44f5",
+  "selection_requirements": {
+    "minimum_delta_error_0.30_recall": 0.82,
+    "minimum_delta_error_0.45_recall": 0.82,
+    "maximum_development_multipref_family_rate": 0.075,
+    "maximum_development_web_channel_family_rate": 0.035
+  },
+  "stability_interval_mass": 0.90,
+  "stability_replicates": 250,
+  "worker_processes": 32
+}

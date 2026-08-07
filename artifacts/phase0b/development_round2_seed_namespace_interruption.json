@@ -1,0 +1,15 @@
+{
+  "collision_example": {
+    "development_derived_seed": 410000000,
+    "prospective_locked_seed": 410000000
+  },
+  "development_only": true,
+  "interruption_reason_code": "prelock_seed_namespace_collision_risk",
+  "locked_seeds_touched": false,
+  "observational_temporal_outcomes_inspected": false,
+  "original_development_seed_base": 210000000,
+  "output_rows_produced": 0,
+  "superseded_basis_commit": "0a0a9f9e1acddb549be4c1c5ec8c31782303d5d4",
+  "superseding_development_config_sha256": "2765b79abe59135751b2251b2a81808d7e7901500115ccf7cd5c3c90e875564c",
+  "superseding_freeze_script_sha256": "b6335475a48f6b7684cfb3a65b5d555d8e9fa5ed0d0a1edde5feb1592f62add7"
+}

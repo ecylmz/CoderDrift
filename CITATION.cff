@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use CoderDrift, cite the software release and the SoftwareX paper."
+title: "CoderDrift: Design-Aware Temporal Reliability Auditing for Human Annotation Studies"
+type: software
+version: 1.0.0
+date-released: 2026-08-07
+license: BSD-3-Clause
+repository-code: "https://github.com/ecylmz/CoderDrift"
+url: "https://github.com/ecylmz/CoderDrift"
+abstract: >-
+  CoderDrift is a Python toolkit for descriptive, exploratory, and calibrated
+  temporal reliability auditing of nominal and ordinal multi-rater data. It
+  keeps peer-relative and fallible-reference evidence separate and requires
+  design-specific immutable profiles for primary labels.
+keywords:
+  - human annotation
+  - inter-rater reliability
+  - temporal reliability
+  - change-point detection
+  - research software
+  - reproducibility
+authors:
+  - family-names: "Yılmaz"
+    given-names: "Emre Can"
+    email: "emrecan@omu.edu.tr"
+    affiliation: "Samsun Vocational School, Ondokuz Mayis University"
+    orcid: "https://orcid.org/0000-0003-4365-9131"

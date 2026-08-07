@@ -1,0 +1,28 @@
+{
+  "coders_per_panel": 5,
+  "detector": {
+    "effect_threshold": 0.04,
+    "penalty_multiplier": 0.04
+  },
+  "development_calibration_sha256": "d44a7a95f7c11984613e2358838705560fc6650e6ca527e7789c10dba4eb09bb",
+  "development_config_sha256": "95e3c522d748b7742a7eb5be75a7b9c4f82468ccb13c31d56221ccd7ba6e1908",
+  "development_round1_sha256": "63ced85dacad43c6fdba2f907961479f1fedaef983de30ab67fcc2c3d2567b71",
+  "development_selection_sha256": "cdf85b3e9e38b3fe3c7e8c587d49dab1302a8192cff6c72222bf353332ff5d5f",
+  "family_sizes": [5, 20, 50],
+  "identification_seed_base": 90000000,
+  "large_effect": 0.45,
+  "lengths": [50, 100, 250],
+  "lock_date_utc": "2026-08-01",
+  "locked_replicates": 300,
+  "locked_seed_base": 7000000,
+  "moderate_effect": 0.3,
+  "observational_temporal_outcomes_inspected_before_lock": false,
+  "primary_minimum_n": 250,
+  "resampling_inner_replicates": 100,
+  "resampling_outer_replicates": 100,
+  "resampling_precision_note": "One hundred outer replications give Monte Carlo standard error at most 0.05 for a coverage proportion; one hundred inner replications are sufficient for the Phase 0 stability-versus-naive diagnostic. No nominal breakpoint confidence interval is authorized, and any future final interval requires at least 1000 replicates unless separately justified.",
+  "resampling_seed_base": 70000000,
+  "scenario_count": 8,
+  "small_effect": 0.2,
+  "worker_processes": 8
+}

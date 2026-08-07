@@ -1,0 +1,9 @@
+cell_id,channel,n,latent_delta_error,execution_status,outer_simulated_panels,raw_alerted_panels,inner_replications_per_raw_alerted_panel,support_qualification_rate,conditional_true_location_inclusion,unconditional_joint_inclusion,median_normalized_region_width,p90_normalized_region_width,support_threshold,permitted_label,stability_viable
+webcrowd25k_peer_n250_latent_0.30,peer,250,0.3,NOT_RUN_RAW_RECALL_UPPER_BOUND_BELOW_0.80,1000,347,0,,,,,,0.6,empirical location stability region,False
+webcrowd25k_peer_n250_latent_0.45,peer,250,0.45,RUN_RAW_SCREEN_CAN_STILL_MEET_FINAL_GATE,1000,986,250,0.9939148073022313,0.8908163265306123,0.873,0.06,0.09310000000000004,0.6,empirical location stability region,True
+webcrowd25k_peer_n500_latent_0.30,peer,500,0.3,RUN_RAW_SCREEN_CAN_STILL_MEET_FINAL_GATE,1000,940,250,0.9744680851063829,0.8864628820960698,0.812,0.06,0.08399999999999977,0.6,empirical location stability region,True
+webcrowd25k_peer_n500_latent_0.45,peer,500,0.45,RUN_RAW_SCREEN_CAN_STILL_MEET_FINAL_GATE,1000,1000,250,1.0,0.91,0.91,0.02,0.04,0.6,empirical location stability region,True
+webcrowd25k_binary_reference_n250_latent_0.30,binary_reference,250,0.3,RUN_RAW_SCREEN_CAN_STILL_MEET_FINAL_GATE,1000,903,250,0.9933554817275747,0.8193979933110368,0.735,0.14,0.22,0.6,empirical location stability region,True
+webcrowd25k_binary_reference_n250_latent_0.45,binary_reference,250,0.45,RUN_RAW_SCREEN_CAN_STILL_MEET_FINAL_GATE,1000,1000,250,1.0,0.908,0.908,0.06,0.12,0.6,empirical location stability region,True
+webcrowd25k_binary_reference_n500_latent_0.30,binary_reference,500,0.3,RUN_RAW_SCREEN_CAN_STILL_MEET_FINAL_GATE,1000,999,250,1.0,0.8998998998998999,0.899,0.08,0.12,0.6,empirical location stability region,True
+webcrowd25k_binary_reference_n500_latent_0.45,binary_reference,500,0.45,RUN_RAW_SCREEN_CAN_STILL_MEET_FINAL_GATE,1000,1000,250,1.0,0.898,0.898,0.02,0.05099999999999966,0.6,empirical location stability region,True

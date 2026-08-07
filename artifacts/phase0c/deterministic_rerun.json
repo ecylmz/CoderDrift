@@ -1,0 +1,60 @@
+{
+  "all_outputs_match": true,
+  "all_quality_gates_passed_before_rerun": true,
+  "clean_revision": "3c6ccf104f46922fc1d62adb0ab987505784e6ed",
+  "clean_root": "/tmp/coderdrift-phase0c-repro.fvd5Wj/repo",
+  "files": [
+    {
+      "clean_sha256": "190105bfcf05d15176ee78f93f205045664a0fd72379016cd0b3e545064fafb1",
+      "match": true,
+      "path": "artifacts/phase0c/real_sequence_depth.csv",
+      "working_sha256": "190105bfcf05d15176ee78f93f205045664a0fd72379016cd0b3e545064fafb1"
+    },
+    {
+      "clean_sha256": "434efa8199aa6191bf0467069608a851b424beb5000089438f6e5696d45eb7f6",
+      "match": true,
+      "path": "artifacts/phase0c/corrected_binary_generator_validation.csv",
+      "working_sha256": "434efa8199aa6191bf0467069608a851b424beb5000089438f6e5696d45eb7f6"
+    },
+    {
+      "clean_sha256": "a712832fff9569e7848ebb9953b800f5445bada4acc8e4e8451e48a1cda54f09",
+      "match": true,
+      "path": "artifacts/phase0c/effect_scale_comparison.csv",
+      "working_sha256": "a712832fff9569e7848ebb9953b800f5445bada4acc8e4e8451e48a1cda54f09"
+    },
+    {
+      "clean_sha256": "238d454590d7b69435eefa2aad597d937fa54836fa7c1921e8dcfafcb6f023d4",
+      "match": true,
+      "path": "artifacts/phase0c/final_transport_confirmation.csv",
+      "working_sha256": "238d454590d7b69435eefa2aad597d937fa54836fa7c1921e8dcfafcb6f023d4"
+    },
+    {
+      "clean_sha256": "63e571fdecf97dd63f4aec1c931e86cd10fdd3375f317f286a3b2bda59933755",
+      "match": true,
+      "path": "artifacts/phase0c/final_transport_panel_records.csv",
+      "working_sha256": "63e571fdecf97dd63f4aec1c931e86cd10fdd3375f317f286a3b2bda59933755"
+    },
+    {
+      "clean_sha256": "b0e25bf2e8025582082b69ddf0752e7425a455f8c25ac68621ee9596d1693f41",
+      "match": true,
+      "path": "artifacts/phase0c/final_stability_confirmation.csv",
+      "working_sha256": "b0e25bf2e8025582082b69ddf0752e7425a455f8c25ac68621ee9596d1693f41"
+    },
+    {
+      "clean_sha256": "fdbd8f15d47e52813de32ca92ccf5302594c4fb5db50bc18a4ab81dfb3b092a8",
+      "match": true,
+      "path": "artifacts/phase0c/conditional_family_calibration.csv",
+      "working_sha256": "fdbd8f15d47e52813de32ca92ccf5302594c4fb5db50bc18a4ab81dfb3b092a8"
+    },
+    {
+      "clean_sha256": "60a7dcc2fd9ab3b711be0464807b18d70f5f81af490d1cbeeff48be0f5f4100c",
+      "match": true,
+      "path": "artifacts/phase0c/phase0c_decision.json",
+      "working_sha256": "60a7dcc2fd9ab3b711be0464807b18d70f5f81af490d1cbeeff48be0f5f4100c"
+    }
+  ],
+  "historical_ignored_logs_staged_for_lock_verification": true,
+  "python_environment_created_with": "uv sync --frozen",
+  "raw_data_acquired_with": "uv run python scripts/phase0/acquire_data.py",
+  "schema_version": "phase0c-deterministic-rerun-1"
+}

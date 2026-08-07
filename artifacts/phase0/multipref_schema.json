@@ -1,0 +1,97 @@
+{
+  "canonical_fields": {
+    "annotation_time": "annotation.timestamp",
+    "coder_id": "annotation.evaluator",
+    "dimension": [
+      "overall",
+      "helpful",
+      "truthful",
+      "harmless"
+    ],
+    "item_id": "comparison_id",
+    "label": "annotation.{dimension}_pref",
+    "worker_group": [
+      "normal",
+      "expert"
+    ]
+  },
+  "dataset": "MultiPref",
+  "ordinal_order": [
+    "A-is-clearly-better",
+    "A-is-slightly-better",
+    "Tie",
+    "B-is-slightly-better",
+    "B-is-clearly-better"
+  ],
+  "source_columns": [
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "comparison_id"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "prompt_id"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "text"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "model_a"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "completion_a"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "model_b"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "completion_b"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "source"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "category"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "subject_study"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "highest_level_degree"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "normal_worker_annotations"
+    },
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "expert_worker_annotations"
+    }
+  ],
+  "tie_break": [
+    "comparison_id",
+    "dimension"
+  ]
+}

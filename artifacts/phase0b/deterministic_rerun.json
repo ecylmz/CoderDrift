@@ -1,0 +1,28 @@
+{
+  "comparison": "independent clean-lock execution versus complete workspace rerun",
+  "first_run_commit": "7ed6045f05b3bf6c04d1627bfa6d9c2f3eeb293e",
+  "first_run_environment": "/tmp/coderdrift-phase0b-repro.DHThie/repo",
+  "lock_sha256": "894f77bc8309fc6598cc0ff719e564ddac0e35e967b2a6c3011bbdc4c2e3b6f3",
+  "match": true,
+  "output_hashes": {
+    "artifacts/phase0b/assignment_graph_stress.csv": "014a78b0d060e4d64001940e921a8d56ea4d0a31abc68a8a45e3ceac06eb2daa",
+    "artifacts/phase0b/binary_reference_stress.csv": "984b43936ddc937b2f90db3426e0da6ca45bf54d9d771c9b210c373af56126be",
+    "artifacts/phase0b/case_mix_sensitivity.csv": "095fd2251560a2151e3a9054164c678f5f17edcad2902e45cc60c03e08809afa",
+    "artifacts/phase0b/change_location_stress.csv": "2fcf361eccd3bc2c33f1bbb6da00dcfcb1386ebcddf8f1791951b8241b47f152",
+    "artifacts/phase0b/dataset_union_calibration.csv": "50c17d9d34b74b88e028bd8cb1aec81c9fce8816a0fecf95dd838ea872cd9838",
+    "artifacts/phase0b/familywise_calibration.csv": "bd0e709b8011b2bb467e91c6f2b3f6df5be2a504d56ecec228f4237d9329872d",
+    "artifacts/phase0b/gradual_change_stress.csv": "b7e7fac5d094da0894b6784e5a4d53a2566eb1ad9b73f5f418c04def0f77fc0d",
+    "artifacts/phase0b/identification_checks.csv": "558a841cb65132786acdb9ecf7385564fee30e3ec34260dde56b70b722d29630",
+    "artifacts/phase0b/label_distribution_stress.csv": "3773b1d6347ecb5d822fd37a09d114a83885876a5632cd8cf24f3c3e85f9090a",
+    "artifacts/phase0b/sequence_calibration.csv": "9c766225d1a46dac30ab308648a79eef9910195630da4e25ed2053105cb6dcdd",
+    "artifacts/phase0b/stability_region_validation.csv": "929163b8b6e53a7107d588bd85d474d0fce52650700beaeef7a15daf5e5877bc",
+    "artifacts/phase0b/timestamp_tie_stress.csv": "840b320a5a8d773c9f037d16f1270b48f7e4a9c1e220c96aff2967a375852438",
+    "artifacts/phase0b/transport_performance.csv": "dfa68caa41ec381a3c3b6f9e31b0ba1bdb724f35585d25dc564162afc9bddc04"
+  },
+  "rerun_thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "schema_version": "phase0b-deterministic-rerun-1",
+  "second_run_branch": "phase0b/transport-calibration"
+}

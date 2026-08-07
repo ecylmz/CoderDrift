@@ -1,0 +1,10 @@
+inferential_object,condition,method,outer_replicates,inner_replicates,original_detection_probability,conditional_empirical_90_region_coverage,median_normalized_region_width,median_bootstrap_detection_support,permitted_label,empirical_90_interval_coverage,median_interval_width,truth_approximation,replicates,original_lag1,mean_resampled_lag1,absolute_lag1_error
+breakpoint_location,ordinal_independent,segmentwise_block,100.0,100.0,0.48,0.7083333333333334,0.18349999999999994,0.78,empirical location stability region,,,,,,,
+breakpoint_location,ordinal_independent,naive_unordered,100.0,100.0,0.48,0.020833333333333332,0.0,0.0,empirical location stability region,,,,,,,
+breakpoint_location,bounded_ar1_rho_0.6,segmentwise_block,100.0,100.0,1.0,0.98,0.0,1.0,empirical location stability region,,,,,,,
+breakpoint_location,bounded_ar1_rho_0.6,naive_unordered,100.0,100.0,1.0,0.0,,0.0,empirical location stability region,,,,,,,
+breakpoint_location,S0_stable,segmentwise_block,100.0,100.0,0.0,,,0.0,empirical location stability region,,,,,,,
+static_global_mean_discordance,S0_item_clustered_panel,item_cluster,100.0,100.0,,,,,percentile interval,0.85,0.01660666666666666,0.06703166666666666,,,,
+static_global_mean_discordance,S0_item_clustered_panel,isolated_row_naive,100.0,100.0,,,,,invalid contrast only,0.6,0.009173333333333328,0.06703166666666666,,,,
+temporal_profile_dependence,bounded_ar1_rho_0.7,moving_circular_block,,,,,,,,,,,100.0,0.6972967092673481,0.5732779985878931,0.12401871067945502
+temporal_profile_dependence,bounded_ar1_rho_0.7,naive_unordered,,,,,,,,,,,100.0,0.6972967092673481,0.004307398644841967,0.6929893106225061

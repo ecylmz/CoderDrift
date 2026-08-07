@@ -1,0 +1,72 @@
+{
+  "block_length_rule": "cube_root_bounded",
+  "candidate_jump_rule": "max_1_floor_n_over_50",
+  "channels": {
+    "multipref_peer": {
+      "penalty_multiplier": 0.03,
+      "practical_effect_threshold": 0.04
+    },
+    "webcrowd25k_peer": {
+      "penalty_multiplier": 0.1,
+      "practical_effect_threshold": 0.04
+    },
+    "webcrowd25k_reference": {
+      "penalty_multiplier": 0.5,
+      "practical_effect_threshold": 0.04
+    }
+  },
+  "dataset_union_policy": "WebCrowd25K peer and reference families are co-primary; each one-sided 95% family upper bound must be <=0.05 and their paired empirical union upper bound must be <=0.10",
+  "development_input_hashes": {
+    "development_config": "4ee773f3c668c6947bc8f442403351ebbf849745c541d7b6758e715e12f70eed",
+    "development_policy_candidates": "0d0451b05c196ff1a0c66df9c9fae8127beb01ce10d487db10e5a2b484ecc813",
+    "development_selection": "72e43db5b08d1eece7771805df6f19ff83905dd65d8eddd915d3d0ef77870ed3",
+    "multipref_suitability": "a685e8fb7dc937a1d115a27b47f60840eb26840c6cbb230fd1a484a1dada270c",
+    "prior_art_matrix": "f55c545970976f0d2eec0abb61f86d300fd8d309e77a67fdc4c459e754ea4c35",
+    "transport_templates": "509d64d0a43d60e5fab31c878d9c73b5681480189fb1751e6693e69b867345cb",
+    "webcrowd25k_suitability": "8f6fdb1bb48e26b282a0d74634faee7500e1089e27fc9a0283bfc2eccff0c507"
+  },
+  "family_stress_sizes": [
+    28,
+    50,
+    64
+  ],
+  "identification_seed_base": 6000001210000000000,
+  "lock_basis_commit": "9589887536ab6e7531912e86e6432bfbf690aa78",
+  "lock_date_utc": "2026-08-01",
+  "locked_script_hashes": {
+    "scripts/phase0b/run_locked_calibration.py": "6f8636cde2aecdfa7e504b24d0e2cbe1f5b0b1f8092e0f12f902147abecc8816",
+    "scripts/phase0b/run_sensitivity_identification.py": "5308340362ced5efe29eedf06d8a24d1404b44d94b1c009691f1a5ee416d988a",
+    "scripts/phase0b/run_stability_validation.py": "424d5e89fb4f43f11e476ea7b51f8c1f56a48ebf948dc321f9b1bc7e843d727d",
+    "scripts/phase0b/run_transport_performance.py": "02b328298c0b421a2f8f892ffa55d3d85c20428cc374b201066aeb67c0264990",
+    "src/coderdrift/phase0b/__init__.py": "6ad2b9c9a50bdf395db86e23eedc396bac1509c3e7c50c4e2bb996abfbeca979",
+    "src/coderdrift/phase0b/family_simulation.py": "d0d9b7e694379b8c41d3e4edaeee13e409eec1129834ef4adbcc445cfceb6df0",
+    "src/coderdrift/phase0b/integrity.py": "edc2cd8bf16e23963f135f56f541cc67ac098733c445369268f41a2ef8dbc552",
+    "src/coderdrift/phase0b/policy.py": "b06d3a7c24fb2385f3c389151a79c0d4fc95111f1b250104e2f4e346068bfc6e",
+    "src/coderdrift/phase0b/simulation.py": "c0458188a0ec39a5ee56a4f325f021b3af3fdef6208c5b7fc84e02f64837efab",
+    "src/coderdrift/phase0b/statistics.py": "ce66727c8d91b2ee360b543f512c5ec52e477afbadb42b9c0c2acb5386efaf98"
+  },
+  "locked_seed_base": 2000000410000000000,
+  "locked_stable_studies": 5000,
+  "minimum_segment_rule": "max_20_ceil_0.10n",
+  "minimum_sequence_length": 250,
+  "multipref_family_definition": "all primary-eligible MultiPref evaluator sequences for the overall dimension, peer-relative evidence channel, and primary scalar metric",
+  "multipref_family_size": 64,
+  "observational_temporal_outcomes_inspected_before_lock": false,
+  "policy_schema_version": "phase0b-1",
+  "primary_dimension": "overall",
+  "resampling_seed_base": 3000000610000000000,
+  "secondary_analysis_policy": "MultiPref helpfulness, truthfulness, harmlessness, expert/normal subgroups, category localization, and case-mix adjustment are secondary and create no additional primary alert family",
+  "sensitivity_replicates": 300,
+  "stability_inner_replicates": 250,
+  "stability_interval_mass": 0.9,
+  "stability_outer_replicates": 1000,
+  "stability_replicates": 250,
+  "stability_support_threshold": 0.6,
+  "stability_validation_seed_base": 5000001010000000000,
+  "transport_performance_replicates": 150,
+  "transport_stress_seed_base": 4000000810000000000,
+  "webcrowd25k_family_size": 28,
+  "webcrowd25k_peer_family_definition": "all primary-eligible WebCrowd25K worker sequences for the ordinal peer-relative evidence channel and primary scalar metric",
+  "webcrowd25k_reference_family_definition": "all primary-eligible WebCrowd25K worker sequences for the binary external-reference evidence channel and primary scalar metric",
+  "worker_processes": 48
+}

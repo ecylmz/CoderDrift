@@ -1,0 +1,28 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "CoderDrift",
+  "version": "1.0.0",
+  "description": "Design-aware temporal reliability auditing for human annotation studies",
+  "codeRepository": "https://github.com/ecylmz/CoderDrift",
+  "license": "https://spdx.org/licenses/BSD-3-Clause",
+  "datePublished": "2026-08-07",
+  "programmingLanguage": "Python",
+  "runtimePlatform": "Python 3.12-3.14",
+  "developmentStatus": "active",
+  "applicationCategory": "Scientific software",
+  "operatingSystem": ["Linux", "macOS"],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Emre Can",
+      "familyName": "Yılmaz",
+      "email": "emrecan@omu.edu.tr",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Samsun Vocational School, Ondokuz Mayis University"
+      },
+      "@id": "https://orcid.org/0000-0003-4365-9131"
+    }
+  ]
+}

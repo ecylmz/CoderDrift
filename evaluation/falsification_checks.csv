@@ -1,0 +1,19 @@
+channel_role,method,sequences,raw_candidates,support_qualified,support_qualified_probability,reversal_symmetry_probability,interpretation
+multipref_overall_peer,original,64,27,25,0.390625,,locked primary audit result
+multipref_overall_peer,restricted_permutation,64,18,17,0.265625,,temporal falsification; not causal identification
+multipref_overall_peer,block_permutation,64,20,14,0.21875,,temporal falsification; not causal identification
+multipref_overall_peer,circular_shift,64,29,28,0.4375,,temporal falsification; not causal identification
+multipref_overall_peer,pseudo_time,64,21,21,0.328125,,temporal falsification; not causal identification
+multipref_overall_peer,reversal,64,25,22,0.34375,0.8125,algorithmic symmetry only
+webcrowd_peer_n500,original,17,5,4,0.23529411764705882,,locked primary audit result
+webcrowd_peer_n500,restricted_permutation,17,0,0,0.0,,temporal falsification; not causal identification
+webcrowd_peer_n500,block_permutation,17,0,0,0.0,,temporal falsification; not causal identification
+webcrowd_peer_n500,circular_shift,17,6,4,0.23529411764705882,,temporal falsification; not causal identification
+webcrowd_peer_n500,pseudo_time,17,0,0,0.0,,temporal falsification; not causal identification
+webcrowd_peer_n500,reversal,17,5,4,0.23529411764705882,1.0,algorithmic symmetry only
+webcrowd_binary_reference,original,28,13,10,0.35714285714285715,,locked primary audit result
+webcrowd_binary_reference,restricted_permutation,28,0,0,0.0,,temporal falsification; not causal identification
+webcrowd_binary_reference,block_permutation,28,1,0,0.0,,temporal falsification; not causal identification
+webcrowd_binary_reference,circular_shift,28,15,15,0.5357142857142857,,temporal falsification; not causal identification
+webcrowd_binary_reference,pseudo_time,28,0,0,0.0,,temporal falsification; not causal identification
+webcrowd_binary_reference,reversal,28,13,10,0.35714285714285715,1.0,algorithmic symmetry only

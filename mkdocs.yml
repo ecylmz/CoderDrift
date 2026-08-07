@@ -1,0 +1,22 @@
+site_name: CoderDrift
+site_description: Design-aware temporal reliability auditing for human annotation studies
+repo_url: https://github.com/ecylmz/CoderDrift
+theme:
+  name: material
+  palette:
+    primary: blue grey
+    accent: teal
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Methodology: methodology.md
+  - Calibration tutorial: calibration.md
+  - Data acquisition: data-acquisition.md
+  - Python API: api.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+strict: true

@@ -1,0 +1,31 @@
+data: ../data/derived/webcrowd25k_binary_reference.parquet
+dataset_role: webcrowd25k
+dataset_revision: official archive; HTTP Last-Modified 2018-10-18
+label_type: ordinal
+label_order: [nonrelevant, relevant]
+ordering: sequence
+dimension: relevance_binary
+requested_mode: primary
+evidence_channel: binary_reference
+profile_id: webcrowd_binary_reference
+family_definition: eligible workers with complete binary reference linkage
+family_size: 28
+output_dir: evaluation/webcrowd25k/reference_audit
+batch_size: 50
+rolling_window: 50
+rolling_step: 10
+support_replicates: 250
+random_seed: 9400002110000000000
+case_mix_variable: assignment_group
+reference:
+  column: gold_label
+  provenance: TREC 2014 Web Track assessor judgments joined by topic and document
+  annotators_saw_reference: false
+  independent: true
+  expected_fallibility: assessor judgments may be noisy or temporally unstable
+  reference_change_sensitivity: true
+  mapping:
+    crowd_0_1: nonrelevant
+    crowd_2_3: relevant
+    trec_-2_0: nonrelevant
+    trec_1_2_3_4: relevant

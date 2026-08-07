@@ -1,0 +1,138 @@
+{
+  "files": [
+    {
+      "bytes": 833,
+      "path": "artifacts/phase0c/conditional_family_calibration.csv",
+      "sha256": "fdbd8f15d47e52813de32ca92ccf5302594c4fb5db50bc18a4ab81dfb3b092a8"
+    },
+    {
+      "bytes": 1178,
+      "path": "artifacts/phase0c/corrected_binary_generator_validation.csv",
+      "sha256": "434efa8199aa6191bf0467069608a851b424beb5000089438f6e5696d45eb7f6"
+    },
+    {
+      "bytes": 2724,
+      "path": "artifacts/phase0c/deterministic_rerun.json",
+      "sha256": "12ea832f111cb0d16bbdd08ee2d56e7835f8ef7b42096698c27c9fa1d924829e"
+    },
+    {
+      "bytes": 2759,
+      "path": "artifacts/phase0c/effect_scale_comparison.csv",
+      "sha256": "a712832fff9569e7848ebb9953b800f5445bada4acc8e4e8451e48a1cda54f09"
+    },
+    {
+      "bytes": 1938,
+      "path": "artifacts/phase0c/final_stability_confirmation.csv",
+      "sha256": "b0e25bf2e8025582082b69ddf0752e7425a455f8c25ac68621ee9596d1693f41"
+    },
+    {
+      "bytes": 3109,
+      "path": "artifacts/phase0c/final_transport_confirmation.csv",
+      "sha256": "238d454590d7b69435eefa2aad597d937fa54836fa7c1921e8dcfafcb6f023d4"
+    },
+    {
+      "bytes": 1691637,
+      "path": "artifacts/phase0c/final_transport_panel_records.csv",
+      "sha256": "63e571fdecf97dd63f4aec1c931e86cd10fdd3375f317f286a3b2bda59933755"
+    },
+    {
+      "bytes": 20776,
+      "path": "artifacts/phase0c/phase0c_decision.json",
+      "sha256": "60a7dcc2fd9ab3b711be0464807b18d70f5f81af490d1cbeeff48be0f5f4100c"
+    },
+    {
+      "bytes": 1869,
+      "path": "artifacts/phase0c/real_sequence_depth.csv",
+      "sha256": "190105bfcf05d15176ee78f93f205045664a0fd72379016cd0b3e545064fafb1"
+    },
+    {
+      "bytes": 11717,
+      "path": "configs/phase0c/locked_confirmation.json",
+      "sha256": "f828221a8d9d0ef3ea175dd61b1cf8025f0cbcf4ccf020eaccee6bfb041d2e1a"
+    },
+    {
+      "bytes": 63,
+      "path": "scripts/phase0c/__init__.py",
+      "sha256": "90b7ecb2d160c40ff1d46a1df1750e4f663bf2fb6a8765bd202148934953fa57"
+    },
+    {
+      "bytes": 3247,
+      "path": "scripts/phase0c/audit_real_sequence_depth.py",
+      "sha256": "2958e506aaaab7e1122638aca84798d3dceacd4af2736e5cf5df050de1e2cd96"
+    },
+    {
+      "bytes": 5524,
+      "path": "scripts/phase0c/build_decision.py",
+      "sha256": "7c0353b6cde3d7d7415eae149a02de78e87b1c2fad05585943ad13e115bf3825"
+    },
+    {
+      "bytes": 1864,
+      "path": "scripts/phase0c/build_phase0c_artifact_manifest.py",
+      "sha256": "38914405b0617e2d36118cc32cb8b176d1494244c3850dcbd1a195927cd97b35"
+    },
+    {
+      "bytes": 4237,
+      "path": "scripts/phase0c/freeze_confirmation.py",
+      "sha256": "decfb24e92c4d815584765934e140dcfac3d2481edcc1282d49090c31d48f9cd"
+    },
+    {
+      "bytes": 2335,
+      "path": "scripts/phase0c/record_deterministic_rerun.py",
+      "sha256": "bcde039cea2be6283a3d352ede8422f1300e3b0dc429c2d1711b7614dc6a138d"
+    },
+    {
+      "bytes": 8146,
+      "path": "scripts/phase0c/run_conditional_family_calibration.py",
+      "sha256": "05a7b42562416d46fc780a3cbb59a85f7c73fe4f2879bc72e248ba1681bf77af"
+    },
+    {
+      "bytes": 21043,
+      "path": "scripts/phase0c/run_final_confirmation.py",
+      "sha256": "728fb245ce333eaf72cac63cd41a5651da9841a357fca5d019511152391e9d5e"
+    },
+    {
+      "bytes": 2744,
+      "path": "scripts/phase0c/validate_phase0c_artifacts.py",
+      "sha256": "9865914cbac79a47128ecce5d67654f1b5551de67905b84d2455ce65c65ebfb3"
+    },
+    {
+      "bytes": 58,
+      "path": "src/coderdrift/phase0c/__init__.py",
+      "sha256": "fbcdfc0868fb3861adf6aef0bc53310971117b9543496e82390bc7a6ea13a35c"
+    },
+    {
+      "bytes": 2782,
+      "path": "src/coderdrift/phase0c/decision.py",
+      "sha256": "29004e6b6fc1bad93c4dbba7ed0b5415fcc0b1ab619f0d539e459384722e1826"
+    },
+    {
+      "bytes": 3394,
+      "path": "src/coderdrift/phase0c/depth.py",
+      "sha256": "2146084dd064d01eb73a943d787289c5b4ddb3c694ed5361bb271951b81e1427"
+    },
+    {
+      "bytes": 1253,
+      "path": "src/coderdrift/phase0c/integrity.py",
+      "sha256": "d9afc252a9dce8ec2333fd523da9cc63af53cf681605cc760473129249a460a1"
+    },
+    {
+      "bytes": 6678,
+      "path": "src/coderdrift/phase0c/simulation.py",
+      "sha256": "bf8b8c4af2d86ebc05aab7c7596e5c1937c7bfaec0e82be3ea2a7d4100c4773b"
+    },
+    {
+      "bytes": 5549,
+      "path": "tests/phase0c/test_scope_and_execution.py",
+      "sha256": "985215c4a0a1f6fdd034cf4406d99da6911b4f67bdc614d1e3afc24acf825ec9"
+    },
+    {
+      "bytes": 3739,
+      "path": "tests/phase0c/test_simulation.py",
+      "sha256": "86261febebea7c630fc806f7d215d908d81e80c2a9a14101c4355e499cd64ce8"
+    }
+  ],
+  "git_revision_before_manifest": "3c6ccf104f46922fc1d62adb0ab987505784e6ed",
+  "phase0b_lock_sha256": "894f77bc8309fc6598cc0ff719e564ddac0e35e967b2a6c3011bbdc4c2e3b6f3",
+  "phase0c_lock_sha256": "f828221a8d9d0ef3ea175dd61b1cf8025f0cbcf4ccf020eaccee6bfb041d2e1a",
+  "schema_version": "phase0c-artifact-manifest-1"
+}

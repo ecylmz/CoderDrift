@@ -1,0 +1,73 @@
+{
+  "access_date": "2026-08-01",
+  "archive_sha256": "b88bddedb77df58de9e02679ed6b61242af00dde7cc71de4a6d501ca12114d9c",
+  "behavioral_annotation_coverage": 0.16196438734856491,
+  "behavioral_workers": 106,
+  "crowd_label_distribution": {
+    "0": 5634,
+    "1": 5565,
+    "2": 8623,
+    "3": 4776
+  },
+  "dataset": "WebCrowd25K",
+  "dataset_gate_pass": true,
+  "defensible_order_proportion": 1.0,
+  "duplicate_worker_item_rows": 0,
+  "excluded_annotations": 521,
+  "exclusion_reason_counts": {
+    "missing_item_identifier": 13,
+    "missing_label": 6,
+    "no_response_label_minus_one": 502
+  },
+  "file_sha256": {
+    "behaviorDataRelease.json": "9fecc60906f3c75d7e00e20cc6e594993bc3cabc6184c3fb54a5dab40fd6e11b",
+    "crowd_judgements.csv": "bd26d46006b2aa7ba2f90fc2c280cecf0796cc5dc4e9b42f82fa0a382bfb8412",
+    "gold_judgements.txt": "5a64eaa29ebf58abb24092ebe6df4b76c826e4248018504b4da14b072b8f12a8",
+    "readme.txt": "46c4af8717c15f29be1114c4f9372418593370de22c9ac03910a39d4d94be409"
+  },
+  "gate_checks": {
+    "defensible_order_ge_0_95": true,
+    "five_sequences_n_ge_250": true,
+    "reference_linkage_ge_0_95": true,
+    "research_analysis_permitted": true,
+    "stable_hashed_worker_ids": true,
+    "sufficient_peer_overlap": true,
+    "ten_sequences_n_ge_100": true,
+    "twenty_sequences_n_ge_50": true
+  },
+  "items": 4996,
+  "items_with_at_least_three_workers_proportion": 0.9963971176941553,
+  "items_with_five_workers_proportion": 0.9029223378702962,
+  "license": "Research use only (archive README); raw redistribution not assumed.",
+  "median_item_overlap": 5.0,
+  "minimum_item_overlap": 1,
+  "n_ge_100": 35,
+  "n_ge_200": 30,
+  "n_ge_25": 51,
+  "n_ge_250": 28,
+  "n_ge_50": 44,
+  "ordering_evidence": "Archive README defines start as the worker task-start datetime; ID breaks same-second ties. CSV row order is unused.",
+  "redistribution_policy": {
+    "derived_aggregate_publication": "treated as permitted research use with citation",
+    "raw_archive_committed": false,
+    "raw_redistribution_permitted": "not established"
+  },
+  "reference_linkage_proportion": 1.0,
+  "reference_scale_policy": "Published binary collapse; no unsupported ordinal one-to-one mapping.",
+  "revision": "official archive served 2026-08-01; HTTP Last-Modified 2018-10-18",
+  "same_worker_timestamp_tie_rows": 294,
+  "source_rows": 25119,
+  "timestamp_parse_proportion_after_schema_exclusions": 1.0,
+  "topics": 50,
+  "trec_label_distribution": {
+    "-2": 556,
+    "0": 8211,
+    "1": 3788,
+    "2": 1614,
+    "3": 230,
+    "4": 33
+  },
+  "usable_annotations": 24598,
+  "worker_ids": "Stable release-local hashed IDs (wid); no de-hashing attempted.",
+  "workers": 182
+}

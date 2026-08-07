@@ -1,0 +1,19 @@
+{
+  "design": "192-cell three-channel randomized stress benchmark",
+  "deterministic_hashes": {
+    "evaluation/simulations/baseline_results.csv": "3930e94b90acb9e0e9e0986718b78cfc7f6966815c984d700b1f0042fae4dca9",
+    "evaluation/simulations/benchmark_results.csv": "18e3d7eebbdfa3b3117967d629a1e92d22ccda92a54a53debe92228d9dac59e7",
+    "evaluation/simulations/locked_profile_validation.csv": "507dcd5162ceb140f39f655b92c5129dc89e56409ea33daa01c1b8957d269ddc",
+    "evaluation/simulations/replicate_results.parquet": "17843dac383ea19c2de1926f268b315c5a0bdb7736f3e303676e4bcfe4c0245e",
+    "evaluation/simulations/scenarios.csv": "459233a7ffdbc89d8fd8df8279db5ff19c962bbc417e00a55316ae900f3d1597"
+  },
+  "frozen_validation_sources": [
+    "artifacts/phase0b/transport_performance.csv",
+    "artifacts/phase0c/final_transport_confirmation.csv"
+  ],
+  "post_hoc_retuning": false,
+  "real_temporal_outcomes_inspected": false,
+  "schema_version": "coderdrift-benchmark-1",
+  "seed_base": 9100001810000000000,
+  "stress_replicates": 100
+}

@@ -1,0 +1,13 @@
+{
+  "common_category_counts": {
+    "both": 1,
+    "neither": 7,
+    "peer_only": 3,
+    "reference_only": 6
+  },
+  "common_primary_coders": 17,
+  "interpretation": "observed union count; calibrated false-alert probability remains the locked simulation bound",
+  "peer_primary_members": 17,
+  "reference_primary_members": 28,
+  "unique_coders_with_any_primary_alert": 13
+}

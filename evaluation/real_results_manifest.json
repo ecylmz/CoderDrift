@@ -1,0 +1,20 @@
+{
+  "input_manifest_hashes": {
+    "evaluation/multipref/audit/manifest.json": "2172c65630f9b54cb73ee402210d2f95043239fb74e314f9ec82721e27bcdc6d",
+    "evaluation/webcrowd25k/peer_audit/manifest.json": "c9c46e58c311d0894a63f7d25072603c5e9aee3be0a9f59559336f9fdbf83d28",
+    "evaluation/webcrowd25k/reference_audit/manifest.json": "4c0430cb27ec3c137eeb1a51c34a3fbcdcfe237bafe755eb27def2155f9c0872"
+  },
+  "minimum_sequence_changes": false,
+  "output_hashes": {
+    "evaluation/case_mix_summary.csv": "df657acb7c309a025f9d11a72875ee1f069ce6e5b354c1b977944ed5c518e92d",
+    "evaluation/falsification_checks.csv": "5c0e32f220e2b7033cfac5dcc327599a154079b9884a67ddae572334868171c3",
+    "evaluation/multipref/category_profiles.csv": "7475b041d1a3efbc807892ef6e621987627c0084be3bd0f90af399b84a3888c5",
+    "evaluation/multipref/secondary_dimension_summary.csv": "9208695576ef777ff8f0e850a87a5ebab08836fa6266d422cdf845b06083dc4c",
+    "evaluation/multipref/subgroup_profiles.csv": "3e5b49bc0ee4a09c3fb5b55ab959854ccee30fd152a2709fb7c4576a21e2fd38",
+    "evaluation/webcrowd25k/correspondence.csv": "e27d0974e8be5916d5d112369372891ac20391206bd7f55269013cc376606174",
+    "evaluation/webcrowd25k/dataset_union.json": "c46f0e86fec897efb105e27abd3f336990f363bd0b00906c7bce7a4dfac685cf"
+  },
+  "preanalysis_lock_sha256": "bb9c36940d6e972ec280737a58bd41e98c7d207633273eea35d3f85e9a969845",
+  "schema_version": "coderdrift-real-results-1",
+  "threshold_retuning": false
+}

@@ -1,0 +1,88 @@
+{
+  "canonical_fields": {
+    "annotation_time": "start",
+    "coder_id": "wid",
+    "external_reference": "gold_judgements.txt matched on tid,did",
+    "item_id": [
+      "tid",
+      "did"
+    ],
+    "label": "label"
+  },
+  "dataset": "WebCrowd25K",
+  "ordinal_order": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "source_columns": [
+    {
+      "dtype": "object",
+      "missing": 0,
+      "name": "wid"
+    },
+    {
+      "dtype": "object",
+      "missing": 30,
+      "name": "feedback"
+    },
+    {
+      "dtype": "object",
+      "missing": 13,
+      "name": "url"
+    },
+    {
+      "dtype": "object",
+      "missing": 15,
+      "name": "mapping"
+    },
+    {
+      "dtype": "float64",
+      "missing": 19,
+      "name": "label"
+    },
+    {
+      "dtype": "object",
+      "missing": 8,
+      "name": "start"
+    },
+    {
+      "dtype": "float64",
+      "missing": 13,
+      "name": "tid"
+    },
+    {
+      "dtype": "object",
+      "missing": 18,
+      "name": "design"
+    },
+    {
+      "dtype": "object",
+      "missing": 19,
+      "name": "rationale"
+    },
+    {
+      "dtype": "float64",
+      "missing": 11,
+      "name": "duration"
+    },
+    {
+      "dtype": "object",
+      "missing": 11,
+      "name": "did"
+    },
+    {
+      "dtype": "object",
+      "missing": 4,
+      "name": "ID"
+    }
+  ],
+  "tie_break": [
+    "ID",
+    "tid",
+    "did"
+  ],
+  "timestamp_format": "%a %b %d %H:%M:%S PDT %Y",
+  "timestamp_timezone": "America/Los_Angeles (PDT in every non-missing release value)"
+}

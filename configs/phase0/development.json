@@ -1,0 +1,18 @@
+{
+  "candidate_effect_thresholds": [0.04, 0.05],
+  "calibration_round": 2,
+  "candidate_penalty_multipliers": [0.03, 0.035, 0.04, 0.045, 0.05],
+  "coders_per_panel": 5,
+  "development_replicates": 100,
+  "development_seed_base": 1000000,
+  "effect": 0.3,
+  "family_sizes": [5, 20, 50],
+  "lengths": [50, 100, 250],
+  "primary_eligible_length": 250,
+  "round_2_rationale": "Round 1 showed that a 0.20 error-probability increase could not jointly meet family-50 error control and 0.80 peer-channel recall. Round 2 prospectively defines 0.30 as moderate, retains 0.20 as a documented small-effect result, expands only the conservative penalty range, and applies primary-family selection only to the contract-eligible n=250 stratum.",
+  "selection_margin": {
+    "sequence_false_alert_max": 0.04,
+    "study_familywise_max": 0.08
+  },
+  "worker_processes": 10
+}

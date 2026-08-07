@@ -1,0 +1,34 @@
+dataset,channel,diagnostic,replicates,final_policy_alert_probability,reversal_symmetry_match_probability,permitted_evidence_label,causal_coder_deterioration_claim
+multipref,peer,stable,300,0.0,,unresolved temporal change,False
+multipref,peer,prevalence_only,300,0.0,,unresolved temporal change,False
+multipref,peer,difficulty_only,300,0.20333333333333334,,case-mix-associated instability,False
+multipref,peer,shared_change,300,1.0,,peer-relative divergence,False
+multipref,peer,reference_noise_only,300,0.0,,reference-instability warning,False
+multipref,peer,original_abrupt,300,0.84,,temporal reliability instability,False
+multipref,peer,restricted_within_coder_permutation,300,0.0033333333333333335,,temporal falsification,False
+multipref,peer,block_permutation,300,0.03,,temporal falsification,False
+multipref,peer,circular_shift,300,0.44,,temporal falsification,False
+multipref,peer,pseudo_time,300,0.0033333333333333335,,temporal falsification,False
+multipref,peer,sequence_reversal,300,0.88,1.0,algorithmic symmetry diagnostic only,False
+webcrowd25k,peer,stable,300,0.0,,unresolved temporal change,False
+webcrowd25k,peer,prevalence_only,300,0.0,,unresolved temporal change,False
+webcrowd25k,peer,difficulty_only,300,0.24333333333333335,,case-mix-associated instability,False
+webcrowd25k,peer,shared_change,300,0.9966666666666667,,peer-relative divergence,False
+webcrowd25k,peer,reference_noise_only,300,0.0,,reference-instability warning,False
+webcrowd25k,peer,original_abrupt,300,0.9966666666666667,,temporal reliability instability,False
+webcrowd25k,peer,restricted_within_coder_permutation,300,0.01,,temporal falsification,False
+webcrowd25k,peer,block_permutation,300,0.18666666666666668,,temporal falsification,False
+webcrowd25k,peer,circular_shift,300,0.8333333333333334,,temporal falsification,False
+webcrowd25k,peer,pseudo_time,300,0.0,,temporal falsification,False
+webcrowd25k,peer,sequence_reversal,300,0.9933333333333333,1.0,algorithmic symmetry diagnostic only,False
+webcrowd25k,reference,stable,300,0.0,,unresolved temporal change,False
+webcrowd25k,reference,prevalence_only,300,0.0,,unresolved temporal change,False
+webcrowd25k,reference,difficulty_only,300,0.023333333333333334,,case-mix-associated instability,False
+webcrowd25k,reference,shared_change,300,0.86,,peer-relative divergence,False
+webcrowd25k,reference,reference_noise_only,300,0.74,,reference-instability warning,False
+webcrowd25k,reference,original_abrupt,300,0.8933333333333333,,temporal reliability instability,False
+webcrowd25k,reference,restricted_within_coder_permutation,300,0.0,,temporal falsification,False
+webcrowd25k,reference,block_permutation,300,0.06,,temporal falsification,False
+webcrowd25k,reference,circular_shift,300,0.5333333333333333,,temporal falsification,False
+webcrowd25k,reference,pseudo_time,300,0.006666666666666667,,temporal falsification,False
+webcrowd25k,reference,sequence_reversal,300,0.87,1.0,algorithmic symmetry diagnostic only,False

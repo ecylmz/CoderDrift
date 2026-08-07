@@ -1,0 +1,95 @@
+{
+  "candidate_summaries": [
+    {
+      "effect_threshold": 0.04,
+      "maximum_familywise_alert": 0.45,
+      "maximum_sequence_false_alert": 0.0122,
+      "minimum_n250_moderate_recall": 0.97,
+      "passes_development_margin": false,
+      "penalty_multiplier": 0.03
+    },
+    {
+      "effect_threshold": 0.05,
+      "maximum_familywise_alert": 0.45,
+      "maximum_sequence_false_alert": 0.0122,
+      "minimum_n250_moderate_recall": 0.97,
+      "passes_development_margin": false,
+      "penalty_multiplier": 0.03
+    },
+    {
+      "effect_threshold": 0.04,
+      "maximum_familywise_alert": 0.2,
+      "maximum_sequence_false_alert": 0.0044,
+      "minimum_n250_moderate_recall": 0.95,
+      "passes_development_margin": false,
+      "penalty_multiplier": 0.035
+    },
+    {
+      "effect_threshold": 0.05,
+      "maximum_familywise_alert": 0.2,
+      "maximum_sequence_false_alert": 0.0044,
+      "minimum_n250_moderate_recall": 0.95,
+      "passes_development_margin": false,
+      "penalty_multiplier": 0.035
+    },
+    {
+      "effect_threshold": 0.04,
+      "maximum_familywise_alert": 0.06,
+      "maximum_sequence_false_alert": 0.0012,
+      "minimum_n250_moderate_recall": 0.94,
+      "passes_development_margin": true,
+      "penalty_multiplier": 0.04
+    },
+    {
+      "effect_threshold": 0.05,
+      "maximum_familywise_alert": 0.06,
+      "maximum_sequence_false_alert": 0.0012,
+      "minimum_n250_moderate_recall": 0.94,
+      "passes_development_margin": true,
+      "penalty_multiplier": 0.04
+    },
+    {
+      "effect_threshold": 0.04,
+      "maximum_familywise_alert": 0.05,
+      "maximum_sequence_false_alert": 0.001,
+      "minimum_n250_moderate_recall": 0.92,
+      "passes_development_margin": true,
+      "penalty_multiplier": 0.045
+    },
+    {
+      "effect_threshold": 0.05,
+      "maximum_familywise_alert": 0.05,
+      "maximum_sequence_false_alert": 0.001,
+      "minimum_n250_moderate_recall": 0.92,
+      "passes_development_margin": true,
+      "penalty_multiplier": 0.045
+    },
+    {
+      "effect_threshold": 0.04,
+      "maximum_familywise_alert": 0.02,
+      "maximum_sequence_false_alert": 0.0004,
+      "minimum_n250_moderate_recall": 0.9,
+      "passes_development_margin": true,
+      "penalty_multiplier": 0.05
+    },
+    {
+      "effect_threshold": 0.05,
+      "maximum_familywise_alert": 0.02,
+      "maximum_sequence_false_alert": 0.0004,
+      "minimum_n250_moderate_recall": 0.9,
+      "passes_development_margin": true,
+      "penalty_multiplier": 0.05
+    }
+  ],
+  "development_only": true,
+  "selected": {
+    "effect_threshold": 0.04,
+    "maximum_familywise_alert": 0.06,
+    "maximum_sequence_false_alert": 0.0012,
+    "minimum_n250_moderate_recall": 0.94,
+    "passes_development_margin": true,
+    "penalty_multiplier": 0.04
+  },
+  "selection_rule": "Maximize the worse-channel n=250 moderate S1 recall among candidates meeting every prespecified development safety margin; break ties by lower maximum familywise rate, then lower penalty and threshold.",
+  "source_config": "configs/phase0/development.json"
+}

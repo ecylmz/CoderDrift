@@ -1,0 +1,11 @@
+channel,source_label,meaning,binary_reference_scale
+crowd,0,Definitely Not Relevant,0
+crowd,1,Probably Not Relevant,0
+crowd,2,Probably Relevant,1
+crowd,3,Definitely Relevant,1
+TREC,-2,Spam or junk,0
+TREC,0,Not relevant,0
+TREC,1,Relevant,1
+TREC,2,Highly relevant,1
+TREC,3,Key,1
+TREC,4,Navigational,1

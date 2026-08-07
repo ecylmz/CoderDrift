@@ -1,0 +1,267 @@
+{
+  "files": [
+    {
+      "bytes": 3405,
+      "path": "artifacts/phase0b/artifact_schema_validation.json",
+      "sha256": "56db3f6ac417a359444ba1459a453931b5fb1c1c89eaacd6a5c4ee959fa1b38e"
+    },
+    {
+      "bytes": 7891,
+      "path": "artifacts/phase0b/assignment_graph_stress.csv",
+      "sha256": "014a78b0d060e4d64001940e921a8d56ea4d0a31abc68a8a45e3ceac06eb2daa"
+    },
+    {
+      "bytes": 2089,
+      "path": "artifacts/phase0b/binary_reference_stress.csv",
+      "sha256": "984b43936ddc937b2f90db3426e0da6ca45bf54d9d771c9b210c373af56126be"
+    },
+    {
+      "bytes": 3375,
+      "path": "artifacts/phase0b/case_mix_sensitivity.csv",
+      "sha256": "095fd2251560a2151e3a9054164c678f5f17edcad2902e45cc60c03e08809afa"
+    },
+    {
+      "bytes": 10096,
+      "path": "artifacts/phase0b/change_location_stress.csv",
+      "sha256": "2fcf361eccd3bc2c33f1bbb6da00dcfcb1386ebcddf8f1791951b8241b47f152"
+    },
+    {
+      "bytes": 690,
+      "path": "artifacts/phase0b/dataset_union_calibration.csv",
+      "sha256": "50c17d9d34b74b88e028bd8cb1aec81c9fce8816a0fecf95dd838ea872cd9838"
+    },
+    {
+      "bytes": 2122,
+      "path": "artifacts/phase0b/deterministic_rerun.json",
+      "sha256": "50d4cdd318c30473c7fb1724cb57f14825a5d7018ec2b089f2b3c5661416d89c"
+    },
+    {
+      "bytes": 10922,
+      "path": "artifacts/phase0b/development_policy_candidates.csv",
+      "sha256": "0d0451b05c196ff1a0c66df9c9fae8127beb01ce10d487db10e5a2b484ecc813"
+    },
+    {
+      "bytes": 818,
+      "path": "artifacts/phase0b/development_reference_penalty_pilot.csv",
+      "sha256": "31ebcdfb168ec94d0512fea76ac9cd0be797e35231232a4dd18a4128a3de5c48"
+    },
+    {
+      "bytes": 457,
+      "path": "artifacts/phase0b/development_round1_failure.json",
+      "sha256": "3f7eaf0909f92f13c09be96bb6a73050654dcc4b00d0e550a1b7cdc54882093f"
+    },
+    {
+      "bytes": 757,
+      "path": "artifacts/phase0b/development_round2_interruption.json",
+      "sha256": "04f5625fecf0157c439899fdefb577bb043b01af252fd0564991178d9a00d4f4"
+    },
+    {
+      "bytes": 669,
+      "path": "artifacts/phase0b/development_round2_seed_namespace_interruption.json",
+      "sha256": "7a7212e757137d6546a28ad91eea2ef81820f08c5a2f124fee15e6786a26c5b5"
+    },
+    {
+      "bytes": 5251,
+      "path": "artifacts/phase0b/development_round3_failure.csv",
+      "sha256": "ae0c0406308e8c0d882fa3f97cf2ed040abd13f0db88dc20526dd093e8ef44f5"
+    },
+    {
+      "bytes": 700,
+      "path": "artifacts/phase0b/development_round3_failure.json",
+      "sha256": "f1036e7fe6ba4bdf34f9c88e26b37aab1c7a8042a8cb00b97f7bbb3c17f51b64"
+    },
+    {
+      "bytes": 11746,
+      "path": "artifacts/phase0b/development_selection.json",
+      "sha256": "72e43db5b08d1eece7771805df6f19ff83905dd65d8eddd915d3d0ef77870ed3"
+    },
+    {
+      "bytes": 1588,
+      "path": "artifacts/phase0b/familywise_calibration.csv",
+      "sha256": "bd0e709b8011b2bb467e91c6f2b3f6df5be2a504d56ecec228f4237d9329872d"
+    },
+    {
+      "bytes": 6938,
+      "path": "artifacts/phase0b/gradual_change_stress.csv",
+      "sha256": "b7e7fac5d094da0894b6784e5a4d53a2566eb1ad9b73f5f418c04def0f77fc0d"
+    },
+    {
+      "bytes": 2954,
+      "path": "artifacts/phase0b/identification_checks.csv",
+      "sha256": "558a841cb65132786acdb9ecf7385564fee30e3ec34260dde56b70b722d29630"
+    },
+    {
+      "bytes": 3067,
+      "path": "artifacts/phase0b/label_distribution_stress.csv",
+      "sha256": "3773b1d6347ecb5d822fd37a09d114a83885876a5632cd8cf24f3c3e85f9090a"
+    },
+    {
+      "bytes": 4274,
+      "path": "artifacts/phase0b/locked_primary.json",
+      "sha256": "894f77bc8309fc6598cc0ff719e564ddac0e35e967b2a6c3011bbdc4c2e3b6f3"
+    },
+    {
+      "bytes": 15308,
+      "path": "artifacts/phase0b/prior_art_matrix.csv",
+      "sha256": "f55c545970976f0d2eec0abb61f86d300fd8d309e77a67fdc4c459e754ea4c35"
+    },
+    {
+      "bytes": 1601,
+      "path": "artifacts/phase0b/sequence_calibration.csv",
+      "sha256": "9c766225d1a46dac30ab308648a79eef9910195630da4e25ed2053105cb6dcdd"
+    },
+    {
+      "bytes": 6128,
+      "path": "artifacts/phase0b/stability_region_validation.csv",
+      "sha256": "929163b8b6e53a7107d588bd85d474d0fce52650700beaeef7a15daf5e5877bc"
+    },
+    {
+      "bytes": 5175,
+      "path": "artifacts/phase0b/timestamp_tie_stress.csv",
+      "sha256": "840b320a5a8d773c9f037d16f1270b48f7e4a9c1e220c96aff2967a375852438"
+    },
+    {
+      "bytes": 14401,
+      "path": "artifacts/phase0b/transport_performance.csv",
+      "sha256": "dfa68caa41ec381a3c3b6f9e31b0ba1bdb724f35585d25dc564162afc9bddc04"
+    },
+    {
+      "bytes": 8769,
+      "path": "artifacts/phase0b/transport_templates.json",
+      "sha256": "509d64d0a43d60e5fab31c878d9c73b5681480189fb1751e6693e69b867345cb"
+    },
+    {
+      "bytes": 2496,
+      "path": "configs/phase0b/development.json",
+      "sha256": "4ee773f3c668c6947bc8f442403351ebbf849745c541d7b6758e715e12f70eed"
+    },
+    {
+      "bytes": 4274,
+      "path": "configs/phase0b/locked_primary.json",
+      "sha256": "894f77bc8309fc6598cc0ff719e564ddac0e35e967b2a6c3011bbdc4c2e3b6f3"
+    },
+    {
+      "bytes": 43,
+      "path": "scripts/phase0b/__init__.py",
+      "sha256": "70a11a22ad1cac9a3f9d7c524a38b8ac6d689de2857ae2787234d2724f2769e8"
+    },
+    {
+      "bytes": 2918,
+      "path": "scripts/phase0b/build_phase0b_artifact_manifest.py",
+      "sha256": "8859032d0249ad582ea630a6f702812dbee354d5b49f0163a28bd39b9aecd805"
+    },
+    {
+      "bytes": 31328,
+      "path": "scripts/phase0b/build_prior_art.py",
+      "sha256": "3538677c255b35c7f96771e544608ba3b8ee56f3b58d552dd0e56db21419cfbc"
+    },
+    {
+      "bytes": 6702,
+      "path": "scripts/phase0b/extract_transport_templates.py",
+      "sha256": "d4058219c551cf1c57e4a01fe48c87b1650cf5a87dd6ddfef592977f73a16eb3"
+    },
+    {
+      "bytes": 6177,
+      "path": "scripts/phase0b/freeze_primary_policy.py",
+      "sha256": "b6335475a48f6b7684cfb3a65b5d555d8e9fa5ed0d0a1edde5feb1592f62add7"
+    },
+    {
+      "bytes": 26134,
+      "path": "scripts/phase0b/run_development.py",
+      "sha256": "b104402c3258ce5b9a6a606277bcc0b8bca14f9ced0638e543141d792913d15d"
+    },
+    {
+      "bytes": 12720,
+      "path": "scripts/phase0b/run_locked_calibration.py",
+      "sha256": "6f8636cde2aecdfa7e504b24d0e2cbe1f5b0b1f8092e0f12f902147abecc8816"
+    },
+    {
+      "bytes": 4548,
+      "path": "scripts/phase0b/run_reference_penalty_pilot.py",
+      "sha256": "492d8874b3dde689cf0e115f57c1c1549d71fc6740048bbc3c8e1996bbf4c851"
+    },
+    {
+      "bytes": 11808,
+      "path": "scripts/phase0b/run_sensitivity_identification.py",
+      "sha256": "5308340362ced5efe29eedf06d8a24d1404b44d94b1c009691f1a5ee416d988a"
+    },
+    {
+      "bytes": 8646,
+      "path": "scripts/phase0b/run_stability_validation.py",
+      "sha256": "424d5e89fb4f43f11e476ea7b51f8c1f56a48ebf948dc321f9b1bc7e843d727d"
+    },
+    {
+      "bytes": 20279,
+      "path": "scripts/phase0b/run_transport_performance.py",
+      "sha256": "02b328298c0b421a2f8f892ffa55d3d85c20428cc374b201066aeb67c0264990"
+    },
+    {
+      "bytes": 8520,
+      "path": "scripts/phase0b/validate_phase0b_artifacts.py",
+      "sha256": "b381fd67779dddc5357e3989d678832c08a19fb54ba6bd6328000de91b5a2210"
+    },
+    {
+      "bytes": 56,
+      "path": "src/coderdrift/phase0b/__init__.py",
+      "sha256": "6ad2b9c9a50bdf395db86e23eedc396bac1509c3e7c50c4e2bb996abfbeca979"
+    },
+    {
+      "bytes": 6872,
+      "path": "src/coderdrift/phase0b/family_simulation.py",
+      "sha256": "d0d9b7e694379b8c41d3e4edaeee13e409eec1129834ef4adbcc445cfceb6df0"
+    },
+    {
+      "bytes": 803,
+      "path": "src/coderdrift/phase0b/integrity.py",
+      "sha256": "edc2cd8bf16e23963f135f56f541cc67ac098733c445369268f41a2ef8dbc552"
+    },
+    {
+      "bytes": 10155,
+      "path": "src/coderdrift/phase0b/policy.py",
+      "sha256": "b06d3a7c24fb2385f3c389151a79c0d4fc95111f1b250104e2f4e346068bfc6e"
+    },
+    {
+      "bytes": 13563,
+      "path": "src/coderdrift/phase0b/simulation.py",
+      "sha256": "c0458188a0ec39a5ee56a4f325f021b3af3fdef6208c5b7fc84e02f64837efab"
+    },
+    {
+      "bytes": 2122,
+      "path": "src/coderdrift/phase0b/statistics.py",
+      "sha256": "ce66727c8d91b2ee360b543f512c5ec52e477afbadb42b9c0c2acb5386efaf98"
+    },
+    {
+      "bytes": 5991,
+      "path": "tests/phase0b/test_policy_statistics.py",
+      "sha256": "2534a42de86ad281a204eb8be378154bc231cb3ccb09cc121ac17f19a726571e"
+    },
+    {
+      "bytes": 3852,
+      "path": "tests/phase0b/test_transport_simulation.py",
+      "sha256": "2b004e4900e5a2eb45068f08e40173c969ebd1ed354764bfec98b72276a82a5d"
+    }
+  ],
+  "git_revision_before_manifest": "9bc92cb80d8e2e1a0f71aa72fdeddf118d1335a9",
+  "lock_basis_commit": "9589887536ab6e7531912e86e6432bfbf690aa78",
+  "lock_sha256": "894f77bc8309fc6598cc0ff719e564ddac0e35e967b2a6c3011bbdc4c2e3b6f3",
+  "policy_lock_commit": "7ed6045f05b3bf6c04d1627bfa6d9c2f3eeb293e",
+  "required_outputs": [
+    "prior_art_matrix.csv",
+    "development_policy_candidates.csv",
+    "development_selection.json",
+    "locked_primary.json",
+    "sequence_calibration.csv",
+    "familywise_calibration.csv",
+    "dataset_union_calibration.csv",
+    "transport_performance.csv",
+    "assignment_graph_stress.csv",
+    "label_distribution_stress.csv",
+    "binary_reference_stress.csv",
+    "change_location_stress.csv",
+    "gradual_change_stress.csv",
+    "timestamp_tie_stress.csv",
+    "stability_region_validation.csv",
+    "case_mix_sensitivity.csv",
+    "identification_checks.csv"
+  ]
+}

@@ -1,0 +1,18 @@
+data: ../../examples/data/ordinal_exploratory.csv
+dataset_role: synthetic_tutorial
+label_type: ordinal
+label_order:
+  - 0
+  - 1
+  - 2
+  - 3
+ordering: sequence
+dimension: relevance
+requested_mode: exploratory
+evidence_channel: peer
+output_dir: examples/output/ordinal_exploratory
+batch_size: 25
+rolling_window: 40
+rolling_step: 5
+random_seed: 20260807
+case_mix_variable: assignment_group

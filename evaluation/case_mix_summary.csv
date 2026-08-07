@@ -1,0 +1,4 @@
+channel_role,primary_sequences,raw_candidates,adjusted_candidates,persisted,attenuated_to_no_candidate,emerged_after_adjustment,minimum_common_stratum_count,interpretation
+multipref_overall_peer,64,27,23,22,5,1,1,secondary pre-annotation-strata sensitivity; no causal identification
+webcrowd_peer_n500,17,5,5,5,0,0,211,secondary pre-annotation-strata sensitivity; no causal identification
+webcrowd_binary_reference,28,13,13,13,0,0,56,secondary pre-annotation-strata sensitivity; no causal identification

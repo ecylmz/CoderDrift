@@ -1,0 +1,9 @@
+{
+  "breakpoint_output_label": "empirical location stability region",
+  "lock_sha256": "a790d2339aabc1a6b8d285f012d00160924f60ef5deca95dcbb5b1df90610b37",
+  "naive_unordered_retained_for_inference": false,
+  "outputs": {
+    "identification_checks.csv": "3e2fdd961e1b1a61cf55239ee9c02cea2c602781f92b957c6f9ed52f6c848df8",
+    "resampling_validation.csv": "b020a471482dc3526c2f97dee84c2ace69ececcdc286e4c307ee3465759fd7e3"
+  }
+}

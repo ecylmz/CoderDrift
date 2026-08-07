@@ -1,0 +1,29 @@
+peer_supported,category,peer_primary_alert,reference_primary_alert,peer_direction,reference_direction,peer_location,reference_location,absolute_location_distance,peer_effect,reference_effect,interpretation,sequence_alias
+True,both,True,True,-1.0,-1,1102.0,1218.0,116.0,-0.1286233123517606,-0.2765826042202779,separate peer and fallible-reference evidence,W01
+True,neither,False,False,0.0,0,,,,,,no calibrated temporal instability in either channel,W02
+True,neither,False,False,0.0,0,,,,,,no calibrated temporal instability in either channel,W03
+True,neither,False,False,0.0,0,,,,,,no calibrated temporal instability in either channel,W04
+True,neither,False,False,0.0,0,,,,,,no calibrated temporal instability in either channel,W05
+True,neither,False,False,0.0,0,,,,,,no calibrated temporal instability in either channel,W06
+True,neither,False,False,0.0,-1,,559.0,,,-0.4041765794343114,no calibrated temporal instability in either channel,W07
+True,neither,False,False,0.0,0,,,,,,no calibrated temporal instability in either channel,W08
+True,peer_only,True,False,1.0,0,1320.0,,,0.0954493792586209,,peer-relative divergence without reference corroboration,W09
+True,peer_only,True,False,-1.0,-1,493.0,731.0,238.0,-0.0597121395442629,-0.3769367887014945,peer-relative divergence without reference corroboration,W10
+True,peer_only,True,False,-1.0,0,595.0,,,-0.2146942110177405,,peer-relative divergence without reference corroboration,W11
+False,peer_unsupported,False,True,,1,,108.0,,,0.2300995024875622,unsupported for peer-primary comparison,U01
+False,peer_unsupported,False,False,,1,,56.0,,,0.5892857142857143,unsupported for peer-primary comparison,U02
+False,peer_unsupported,False,True,,1,,266.0,,,0.3977316171785395,unsupported for peer-primary comparison,U03
+False,peer_unsupported,False,False,,0,,,,,,unsupported for peer-primary comparison,U04
+False,peer_unsupported,False,True,,1,,240.0,,,0.5291666666666666,unsupported for peer-primary comparison,U05
+False,peer_unsupported,False,False,,0,,,,,,unsupported for peer-primary comparison,U06
+False,peer_unsupported,False,False,,0,,,,,,unsupported for peer-primary comparison,U07
+False,peer_unsupported,False,False,,0,,,,,,unsupported for peer-primary comparison,U08
+False,peer_unsupported,False,False,,0,,,,,,unsupported for peer-primary comparison,U09
+False,peer_unsupported,False,False,,0,,,,,,unsupported for peer-primary comparison,U10
+False,peer_unsupported,False,False,,0,,,,,,unsupported for peer-primary comparison,U11
+True,reference_only,False,True,0.0,1,,1258.0,,,0.1488311964180808,reference-instability warning; peer channel did not corroborate,W12
+True,reference_only,False,True,0.0,1,,770.0,,,0.1258361749981861,reference-instability warning; peer channel did not corroborate,W13
+True,reference_only,False,True,0.0,-1,,720.0,,,-0.241714659409742,reference-instability warning; peer channel did not corroborate,W14
+True,reference_only,False,True,0.0,1,,160.0,,,0.1800451807228915,reference-instability warning; peer channel did not corroborate,W15
+True,reference_only,False,True,-1.0,1,380.0,320.0,60.0,-0.1381457115009747,0.2625,reference-instability warning; peer channel did not corroborate,W16
+True,reference_only,False,True,0.0,1,,1085.0,,,0.2112611150775621,reference-instability warning; peer channel did not corroborate,W17

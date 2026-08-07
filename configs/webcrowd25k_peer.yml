@@ -1,0 +1,19 @@
+data: ../data/derived/webcrowd25k_ordinal.parquet
+dataset_role: webcrowd25k
+dataset_revision: official archive; HTTP Last-Modified 2018-10-18
+label_type: ordinal
+label_order: [0, 1, 2, 3]
+ordering: sequence
+dimension: relevance_ordinal
+requested_mode: primary
+evidence_channel: peer
+profile_id: webcrowd_peer_n500
+family_definition: eligible workers with at least 500 ordinal annotations
+family_size: 17
+output_dir: evaluation/webcrowd25k/peer_audit
+batch_size: 50
+rolling_window: 50
+rolling_step: 10
+support_replicates: 250
+random_seed: 9300002010000000000
+case_mix_variable: assignment_group

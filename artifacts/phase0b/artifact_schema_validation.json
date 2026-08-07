@@ -1,0 +1,106 @@
+{
+  "schema_version": "phase0b-artifact-validation-1",
+  "status": "PASS",
+  "validated_artifacts": [
+    {
+      "columns": 39,
+      "path": "artifacts/phase0b/assignment_graph_stress.csv",
+      "rows": 21,
+      "sha256": "014a78b0d060e4d64001940e921a8d56ea4d0a31abc68a8a45e3ceac06eb2daa"
+    },
+    {
+      "columns": 39,
+      "path": "artifacts/phase0b/binary_reference_stress.csv",
+      "rows": 4,
+      "sha256": "984b43936ddc937b2f90db3426e0da6ca45bf54d9d771c9b210c373af56126be"
+    },
+    {
+      "columns": 11,
+      "path": "artifacts/phase0b/case_mix_sensitivity.csv",
+      "rows": 24,
+      "sha256": "095fd2251560a2151e3a9054164c678f5f17edcad2902e45cc60c03e08809afa"
+    },
+    {
+      "columns": 39,
+      "path": "artifacts/phase0b/change_location_stress.csv",
+      "rows": 30,
+      "sha256": "2fcf361eccd3bc2c33f1bbb6da00dcfcb1386ebcddf8f1791951b8241b47f152"
+    },
+    {
+      "columns": 18,
+      "path": "artifacts/phase0b/dataset_union_calibration.csv",
+      "rows": 3,
+      "sha256": "50c17d9d34b74b88e028bd8cb1aec81c9fce8816a0fecf95dd838ea872cd9838"
+    },
+    {
+      "columns": 16,
+      "path": "artifacts/phase0b/development_policy_candidates.csv",
+      "rows": 97,
+      "sha256": "0d0451b05c196ff1a0c66df9c9fae8127beb01ce10d487db10e5a2b484ecc813"
+    },
+    {
+      "keys": 7,
+      "path": "artifacts/phase0b/development_selection.json",
+      "sha256": "72e43db5b08d1eece7771805df6f19ff83905dd65d8eddd915d3d0ef77870ed3"
+    },
+    {
+      "columns": 18,
+      "path": "artifacts/phase0b/familywise_calibration.csv",
+      "rows": 9,
+      "sha256": "bd0e709b8011b2bb467e91c6f2b3f6df5be2a504d56ecec228f4237d9329872d"
+    },
+    {
+      "columns": 39,
+      "path": "artifacts/phase0b/gradual_change_stress.csv",
+      "rows": 21,
+      "sha256": "b7e7fac5d094da0894b6784e5a4d53a2566eb1ad9b73f5f418c04def0f77fc0d"
+    },
+    {
+      "columns": 8,
+      "path": "artifacts/phase0b/identification_checks.csv",
+      "rows": 33,
+      "sha256": "558a841cb65132786acdb9ecf7385564fee30e3ec34260dde56b70b722d29630"
+    },
+    {
+      "columns": 39,
+      "path": "artifacts/phase0b/label_distribution_stress.csv",
+      "rows": 8,
+      "sha256": "3773b1d6347ecb5d822fd37a09d114a83885876a5632cd8cf24f3c3e85f9090a"
+    },
+    {
+      "keys": 34,
+      "path": "artifacts/phase0b/locked_primary.json",
+      "sha256": "894f77bc8309fc6598cc0ff719e564ddac0e35e967b2a6c3011bbdc4c2e3b6f3"
+    },
+    {
+      "columns": 20,
+      "path": "artifacts/phase0b/prior_art_matrix.csv",
+      "rows": 20,
+      "sha256": "f55c545970976f0d2eec0abb61f86d300fd8d309e77a67fdc4c459e754ea4c35"
+    },
+    {
+      "columns": 17,
+      "path": "artifacts/phase0b/sequence_calibration.csv",
+      "rows": 9,
+      "sha256": "9c766225d1a46dac30ab308648a79eef9910195630da4e25ed2053105cb6dcdd"
+    },
+    {
+      "columns": 27,
+      "path": "artifacts/phase0b/stability_region_validation.csv",
+      "rows": 21,
+      "sha256": "929163b8b6e53a7107d588bd85d474d0fce52650700beaeef7a15daf5e5877bc"
+    },
+    {
+      "columns": 39,
+      "path": "artifacts/phase0b/timestamp_tie_stress.csv",
+      "rows": 12,
+      "sha256": "840b320a5a8d773c9f037d16f1270b48f7e4a9c1e220c96aff2967a375852438"
+    },
+    {
+      "columns": 39,
+      "path": "artifacts/phase0b/transport_performance.csv",
+      "rows": 54,
+      "sha256": "dfa68caa41ec381a3c3b6f9e31b0ba1bdb724f35585d25dc564162afc9bddc04"
+    }
+  ]
+}

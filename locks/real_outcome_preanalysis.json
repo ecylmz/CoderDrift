@@ -1,0 +1,149 @@
+{
+  "dataset_union": {
+    "comparison_categories": [
+      "neither",
+      "peer_only",
+      "reference_only",
+      "both"
+    ],
+    "dataset": "webcrowd25k",
+    "declared_sequence_memberships": 45,
+    "maximum_false_alert_probability": 0.1,
+    "members": [
+      "webcrowd25k_binary_reference",
+      "webcrowd25k_peer"
+    ]
+  },
+  "exclusion_rules": {
+    "multipref": [
+      "missing_evaluator",
+      "missing_timestamp",
+      "invalid_timestamp",
+      "invalid_ordinal_label",
+      "ambiguous_duplicate_decision_hard_failure"
+    ],
+    "webcrowd25k": [
+      "missing_worker_id",
+      "missing_item_identifier",
+      "missing_label",
+      "no_response_label_minus_one",
+      "missing_start_time",
+      "invalid_start_time",
+      "ambiguous_duplicate_decision_hard_failure",
+      "incomplete_trec_linkage_hard_failure"
+    ]
+  },
+  "figure_schemas": {
+    "figure_1_workflow": [
+      "validated input",
+      "descriptive mode",
+      "exploratory mode",
+      "profile compatibility",
+      "calibrated primary mode",
+      "bounded evidence report"
+    ],
+    "figure_2_calibration_lifecycle": [
+      "prospective design",
+      "development seeds",
+      "immutable profile",
+      "locked seeds",
+      "sequence bound",
+      "family bound",
+      "dataset-union bound"
+    ],
+    "figure_3_multipref": [
+      "eligibility workload",
+      "overall peer temporal profiles",
+      "effect and support",
+      "case-mix sensitivity"
+    ],
+    "figure_4_web_correspondence": [
+      "neither_peer_only_reference_only_both",
+      "direction",
+      "location distance",
+      "effect magnitude",
+      "reference-noise warning"
+    ]
+  },
+  "forbidden_outcome_actions": [
+    "lower minimum sequence lengths",
+    "retune penalties, effect thresholds, or support thresholds",
+    "change primary dimensions or family membership",
+    "change figure or table schemas in response to favorable or unfavorable outcomes",
+    "suppress null, negative, unstable, or reference-only findings"
+  ],
+  "lock_basis_commit": "876167371c246167ef2b2d3c1c3e4027b0eed4da",
+  "lock_date_utc": "2026-08-07",
+  "observational_temporal_outcomes_inspected_before_lock": false,
+  "post_lock_profile_retuning_permitted": false,
+  "primary_families": {
+    "multipref_overall_peer": {
+      "dimension": "overall",
+      "family_size": 64,
+      "membership": "all evaluators with at least 250 retained overall annotations",
+      "minimum_sequence_length": 250,
+      "profile_id": "multipref_overall_peer"
+    },
+    "webcrowd25k_binary_reference": {
+      "dimension": "relevance_binary",
+      "family_size": 28,
+      "membership": "all workers with at least 250 retained annotations and complete TREC linkage",
+      "minimum_sequence_length": 250,
+      "profile_id": "webcrowd_binary_reference"
+    },
+    "webcrowd25k_peer": {
+      "dimension": "relevance_ordinal",
+      "family_size": 17,
+      "membership": "all workers with at least 500 retained four-level annotations",
+      "minimum_sequence_length": 500,
+      "profile_id": "webcrowd_peer_n500"
+    }
+  },
+  "production_input_hashes": {
+    "configs/multipref.yml": "7f3542ac16c331a3d65084665344d0ff672bbb64cce1a0b2f93fbb3f7e32eb07",
+    "configs/webcrowd25k_peer.yml": "73c539af8c983a26c9fc06e607bacb8ff308b8e43f688ef86d258534a488fd4a",
+    "configs/webcrowd25k_reference.yml": "b77edd878294a31510166444ed938c35893ead1a3da4d8a3bf55c6baafbd0cb3",
+    "profiles/multipref_overall_peer.json": "ec8740cd9a2a05b89216a98306e0723526fbe92fd6518cfc2cb86dc4a1a7afa6",
+    "profiles/webcrowd_binary_reference.json": "fba8f9f56adfb496de218d5e953da4396c32ad3af4d7665993ed768b55727cfd",
+    "profiles/webcrowd_peer_n500.json": "ec16aa64d93d3dc5a33d0da0894f2cc0205b0c81c2437dabb8f0698457f2bffa",
+    "src/coderdrift/audit.py": "3700a046de6312bf84e87e8fcbbecdccda2be6aeecafb6459d0202121652ee75",
+    "src/coderdrift/eligibility.py": "a321d56f8e5d0b0537b72dcfc52af56b032af548fc6f3f3b2e187d221eb97e47",
+    "src/coderdrift/io/multipref.py": "b7b2d4d449369f0c433c594f51dfcff1e196414750dae2b1ce5a3c968ca6dea0",
+    "src/coderdrift/io/webcrowd25k.py": "ff5875e9faf3ad61738d5580a0b11b980039510da38b897fb185c7e036f1f398",
+    "src/coderdrift/metrics/agreement.py": "b4774874ab6a73f7121893bc71f27591acbaaab9985ce17eda60e6dbc045a867",
+    "src/coderdrift/metrics/peer.py": "b45fc975a656efa116cfab9feede0dd156bbfb03caf9f1afde4034231adc0d1a",
+    "src/coderdrift/metrics/reference.py": "ba736715ce80a41dd81fda140b303f4f979d91fcf9915a07ae1ee4abf0dc870f",
+    "src/coderdrift/temporal/pelt.py": "f1f9cc90c6a1ccc01d7e810e520faffb0070d5106a2d5d87ef3c89bc521ae4a9",
+    "src/coderdrift/temporal/support.py": "dcc7445264a961a443cfbdb50976ac6e28d9dd97ce7eedbf10a571f03fc444d2"
+  },
+  "reference_mapping": {
+    "crowd_0_1": "nonrelevant",
+    "crowd_2_3": "relevant",
+    "language": "fallible external assessor judgments; never ground truth",
+    "trec_1_2_3_4": "relevant",
+    "trec_minus2_0": "nonrelevant"
+  },
+  "schema_version": "coderdrift-real-outcome-lock-1",
+  "secondary_analyses": {
+    "case_mix": "prespecified pre-annotation strata only; unadjusted analysis remains primary",
+    "multipref_dimensions": [
+      "helpful",
+      "truthful",
+      "harmless"
+    ],
+    "multipref_subgroups": [
+      "normal",
+      "expert"
+    ],
+    "web_peer_n250_to_499": "descriptive or exploratory only"
+  },
+  "source_hashes": {
+    "multipref_parquet": "14dfd204e4e25e426a49904e738e1edd5269bc5fcd5fc3b2b9344864c3569d87",
+    "webcrowd25k_archive": "b88bddedb77df58de9e02679ed6b61242af00dde7cc71de4a6d501ca12114d9c"
+  },
+  "table_schemas": {
+    "table_1_prior_tools": "locked primary-source capability matrix",
+    "table_2_profiles": "three profile definitions and validated minima",
+    "table_3_results": "locked benchmark plus bounded real-data role summary"
+  }
+}

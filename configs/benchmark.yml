@@ -1,0 +1,7 @@
+output_dir: evaluation/simulations
+seed_base: 9100001810000000000
+stress_replicates: 100
+workers: 10
+design: 192-cell three-channel randomized stress benchmark
+profile_validation: frozen Phase 0B and Phase 0C locked artifacts
+real_temporal_outcomes_inspected: false

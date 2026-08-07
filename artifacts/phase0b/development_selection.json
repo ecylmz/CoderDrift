@@ -1,0 +1,355 @@
+{
+  "complete_policy_selection": {
+    "global_candidates": [
+      {
+        "block_length_rule": "fixed_10",
+        "channel_metrics": {
+          "multipref_peer": {
+            "family_rate": 0.0125,
+            "recall_250_030": 0.8666666666666667,
+            "recall_250_045": 1.0,
+            "recall_500_030": 0.9916666666666667,
+            "recall_500_045": 1.0,
+            "sequence_rate": 0.0001953125
+          },
+          "webcrowd25k_peer": {
+            "family_rate": 0.0125,
+            "recall_250_030": 1.0,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 0.0001953125
+          },
+          "webcrowd25k_reference": {
+            "family_rate": 0.01,
+            "recall_250_030": 0.8916666666666667,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 0.00015625
+          }
+        },
+        "minimum_n250_recall": 0.8666666666666667,
+        "passes_development_requirements": true,
+        "stability_support_threshold": 0.6,
+        "web_dataset_union_rate": 0.0225
+      },
+      {
+        "block_length_rule": "fixed_10",
+        "channel_metrics": {
+          "multipref_peer": {
+            "family_rate": 0.00375,
+            "recall_250_030": 0.8,
+            "recall_250_045": 1.0,
+            "recall_500_030": 0.9833333333333333,
+            "recall_500_045": 1.0,
+            "sequence_rate": 5.859375e-05
+          },
+          "webcrowd25k_peer": {
+            "family_rate": 0.00375,
+            "recall_250_030": 0.9833333333333333,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 5.859375e-05
+          },
+          "webcrowd25k_reference": {
+            "family_rate": 0.005,
+            "recall_250_030": 0.85,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 7.8125e-05
+          }
+        },
+        "minimum_n250_recall": 0.8,
+        "passes_development_requirements": false,
+        "stability_support_threshold": 0.7,
+        "web_dataset_union_rate": 0.00875
+      },
+      {
+        "block_length_rule": "fixed_10",
+        "channel_metrics": {
+          "multipref_peer": {
+            "family_rate": 0.00375,
+            "recall_250_030": 0.725,
+            "recall_250_045": 1.0,
+            "recall_500_030": 0.9833333333333333,
+            "recall_500_045": 1.0,
+            "sequence_rate": 5.859375e-05
+          },
+          "webcrowd25k_peer": {
+            "family_rate": 0.00125,
+            "recall_250_030": 0.9833333333333333,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 1.953125e-05
+          },
+          "webcrowd25k_reference": {
+            "family_rate": 0.0025,
+            "recall_250_030": 0.7416666666666667,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 3.90625e-05
+          }
+        },
+        "minimum_n250_recall": 0.725,
+        "passes_development_requirements": false,
+        "stability_support_threshold": 0.8,
+        "web_dataset_union_rate": 0.00375
+      },
+      {
+        "block_length_rule": "cube_root_bounded",
+        "channel_metrics": {
+          "multipref_peer": {
+            "family_rate": 0.00875,
+            "recall_250_030": 0.8666666666666667,
+            "recall_250_045": 1.0,
+            "recall_500_030": 0.9916666666666667,
+            "recall_500_045": 1.0,
+            "sequence_rate": 0.00013671875
+          },
+          "webcrowd25k_peer": {
+            "family_rate": 0.00875,
+            "recall_250_030": 1.0,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 0.00013671875
+          },
+          "webcrowd25k_reference": {
+            "family_rate": 0.01,
+            "recall_250_030": 0.8916666666666667,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 0.00015625
+          }
+        },
+        "minimum_n250_recall": 0.8666666666666667,
+        "passes_development_requirements": true,
+        "stability_support_threshold": 0.6,
+        "web_dataset_union_rate": 0.01875
+      },
+      {
+        "block_length_rule": "cube_root_bounded",
+        "channel_metrics": {
+          "multipref_peer": {
+            "family_rate": 0.0025,
+            "recall_250_030": 0.8083333333333333,
+            "recall_250_045": 1.0,
+            "recall_500_030": 0.9833333333333333,
+            "recall_500_045": 1.0,
+            "sequence_rate": 3.90625e-05
+          },
+          "webcrowd25k_peer": {
+            "family_rate": 0.00125,
+            "recall_250_030": 0.9916666666666667,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 1.953125e-05
+          },
+          "webcrowd25k_reference": {
+            "family_rate": 0.00375,
+            "recall_250_030": 0.8416666666666667,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 5.859375e-05
+          }
+        },
+        "minimum_n250_recall": 0.8083333333333333,
+        "passes_development_requirements": false,
+        "stability_support_threshold": 0.7,
+        "web_dataset_union_rate": 0.005
+      },
+      {
+        "block_length_rule": "cube_root_bounded",
+        "channel_metrics": {
+          "multipref_peer": {
+            "family_rate": 0.00125,
+            "recall_250_030": 0.725,
+            "recall_250_045": 1.0,
+            "recall_500_030": 0.9833333333333333,
+            "recall_500_045": 1.0,
+            "sequence_rate": 1.953125e-05
+          },
+          "webcrowd25k_peer": {
+            "family_rate": 0.0,
+            "recall_250_030": 0.9833333333333333,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 0.0
+          },
+          "webcrowd25k_reference": {
+            "family_rate": 0.0025,
+            "recall_250_030": 0.7416666666666667,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 3.90625e-05
+          }
+        },
+        "minimum_n250_recall": 0.725,
+        "passes_development_requirements": false,
+        "stability_support_threshold": 0.8,
+        "web_dataset_union_rate": 0.0025
+      },
+      {
+        "block_length_rule": "square_root_bounded",
+        "channel_metrics": {
+          "multipref_peer": {
+            "family_rate": 0.01,
+            "recall_250_030": 0.8666666666666667,
+            "recall_250_045": 1.0,
+            "recall_500_030": 0.9916666666666667,
+            "recall_500_045": 1.0,
+            "sequence_rate": 0.00015625
+          },
+          "webcrowd25k_peer": {
+            "family_rate": 0.0125,
+            "recall_250_030": 1.0,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 0.0001953125
+          },
+          "webcrowd25k_reference": {
+            "family_rate": 0.0125,
+            "recall_250_030": 0.9,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 0.0001953125
+          }
+        },
+        "minimum_n250_recall": 0.8666666666666667,
+        "passes_development_requirements": true,
+        "stability_support_threshold": 0.6,
+        "web_dataset_union_rate": 0.025
+      },
+      {
+        "block_length_rule": "square_root_bounded",
+        "channel_metrics": {
+          "multipref_peer": {
+            "family_rate": 0.005,
+            "recall_250_030": 0.8083333333333333,
+            "recall_250_045": 1.0,
+            "recall_500_030": 0.9833333333333333,
+            "recall_500_045": 1.0,
+            "sequence_rate": 7.8125e-05
+          },
+          "webcrowd25k_peer": {
+            "family_rate": 0.00375,
+            "recall_250_030": 0.9833333333333333,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 5.859375e-05
+          },
+          "webcrowd25k_reference": {
+            "family_rate": 0.0075,
+            "recall_250_030": 0.85,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 0.0001171875
+          }
+        },
+        "minimum_n250_recall": 0.8083333333333333,
+        "passes_development_requirements": false,
+        "stability_support_threshold": 0.7,
+        "web_dataset_union_rate": 0.01125
+      },
+      {
+        "block_length_rule": "square_root_bounded",
+        "channel_metrics": {
+          "multipref_peer": {
+            "family_rate": 0.0025,
+            "recall_250_030": 0.725,
+            "recall_250_045": 1.0,
+            "recall_500_030": 0.9833333333333333,
+            "recall_500_045": 1.0,
+            "sequence_rate": 3.90625e-05
+          },
+          "webcrowd25k_peer": {
+            "family_rate": 0.00125,
+            "recall_250_030": 0.9833333333333333,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 1.953125e-05
+          },
+          "webcrowd25k_reference": {
+            "family_rate": 0.0025,
+            "recall_250_030": 0.7583333333333333,
+            "recall_250_045": 1.0,
+            "recall_500_030": 1.0,
+            "recall_500_045": 1.0,
+            "sequence_rate": 3.90625e-05
+          }
+        },
+        "minimum_n250_recall": 0.725,
+        "passes_development_requirements": false,
+        "stability_support_threshold": 0.8,
+        "web_dataset_union_rate": 0.00375
+      }
+    ],
+    "winner": {
+      "block_length_rule": "cube_root_bounded",
+      "channel_metrics": {
+        "multipref_peer": {
+          "family_rate": 0.00875,
+          "recall_250_030": 0.8666666666666667,
+          "recall_250_045": 1.0,
+          "recall_500_030": 0.9916666666666667,
+          "recall_500_045": 1.0,
+          "sequence_rate": 0.00013671875
+        },
+        "webcrowd25k_peer": {
+          "family_rate": 0.00875,
+          "recall_250_030": 1.0,
+          "recall_250_045": 1.0,
+          "recall_500_030": 1.0,
+          "recall_500_045": 1.0,
+          "sequence_rate": 0.00013671875
+        },
+        "webcrowd25k_reference": {
+          "family_rate": 0.01,
+          "recall_250_030": 0.8916666666666667,
+          "recall_250_045": 1.0,
+          "recall_500_030": 1.0,
+          "recall_500_045": 1.0,
+          "sequence_rate": 0.00015625
+        }
+      },
+      "minimum_n250_recall": 0.8666666666666667,
+      "passes_development_requirements": true,
+      "stability_support_threshold": 0.6,
+      "web_dataset_union_rate": 0.01875
+    }
+  },
+  "development_only": true,
+  "development_seed_base": 1000000210000000000,
+  "locked_seeds_touched": false,
+  "observational_temporal_outcomes_inspected": false,
+  "selected_detectors": {
+    "multipref_peer": {
+      "penalty_multiplier": 0.03,
+      "practical_effect_threshold": 0.04
+    },
+    "webcrowd25k_peer": {
+      "penalty_multiplier": 0.1,
+      "practical_effect_threshold": 0.04
+    },
+    "webcrowd25k_reference": {
+      "penalty_multiplier": 0.5,
+      "practical_effect_threshold": 0.04
+    }
+  },
+  "source_config": "configs/phase0b/development.json"
+}

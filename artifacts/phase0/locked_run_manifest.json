@@ -1,0 +1,15 @@
+{
+  "detector": {
+    "effect_threshold": 0.04,
+    "penalty_multiplier": 0.04
+  },
+  "lock_path": "configs/phase0/locked_primary.json",
+  "lock_sha256": "a790d2339aabc1a6b8d285f012d00160924f60ef5deca95dcbb5b1df90610b37",
+  "locked_seeds_touched_only_by_this_script": true,
+  "outputs": {
+    "familywise_calibration.csv": "f5c5d8d66c54413cf6de17dd85b4bd121426365e0710d7bd29a2224bfe8ecb7a",
+    "scenario_alert_patterns.csv": "e10ee0bc7e38a2407acaacc1e6b725b13a983a9e636129a3d6b2336889c6e3ca",
+    "sequence_calibration.csv": "e2ca2add0183790f74d75b306dc55ec83e9eb8cf8c237f90670e77bba5187c08",
+    "sequence_performance.csv": "45026326ef943fc3d8e37aab39d1940836ef21a10f468c031bfe4bad913a1ed7"
+  }
+}
