@@ -4,6 +4,8 @@ CoderDrift 1.0.0 is the first public software release. The repository contains
 code, documentation, synthetic examples, locked calibration evidence,
 benchmark results, and aggregate real-data results.
 
+Archive DOI: https://doi.org/10.5281/zenodo.21843018
+
 The release includes:
 
 - nominal and ordinal long-form validation;
