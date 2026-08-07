@@ -9,7 +9,7 @@ repository-code: "https://github.com/ecylmz/CoderDrift"
 url: "https://github.com/ecylmz/CoderDrift"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.21843018"
+    value: "10.5281/zenodo.21843235"
 abstract: >-
   CoderDrift is a Python toolkit for descriptive, exploratory, and calibrated
   temporal reliability auditing of nominal and ordinal multi-rater data. It

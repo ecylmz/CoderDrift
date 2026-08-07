@@ -2,7 +2,7 @@
   "title": "CoderDrift: Design-Aware Temporal Reliability Auditing for Human Annotation Studies",
   "publication_date": "2026-08-07",
   "upload_type": "software",
-  "description": "CoderDrift is a Python package for temporal reliability audits of nominal and ordinal annotation data. It separates descriptive profiles, exploratory change-point candidates, and calibrated primary alerts. Primary labels require a compatible locked profile for the dataset design and evidence channel. The v1.0 archive contains three built-in profiles, a locked simulation benchmark, aggregate MultiPref and WebCrowd25K results, documentation, and reproduction code. Third-party raw data are not redistributed.",
+  "description": "CoderDrift is a Python package for temporal reliability audits of nominal and ordinal annotation data. It separates descriptive profiles, exploratory change-point candidates, and calibrated primary alerts. Primary labels require a compatible locked profile for the dataset design and evidence channel. The v1.0.0 archive contains three built-in profiles, a locked simulation benchmark, aggregate MultiPref and WebCrowd25K results, documentation, and reproduction code. Third-party raw data are not redistributed.",
   "creators": [
     {
       "name": "Yılmaz, Emre Can",
@@ -27,7 +27,7 @@
       "resource_type": "software"
     },
     {
-      "identifier": "https://github.com/ecylmz/CoderDrift/releases/tag/v1.0",
+      "identifier": "https://github.com/ecylmz/CoderDrift/releases/tag/v1.0.0",
       "relation": "isAlternateIdentifier",
       "resource_type": "software"
     }
