@@ -1,6 +1,6 @@
 # CoderDrift
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21843235.svg)](https://doi.org/10.5281/zenodo.21843235)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21843235.svg)](https://doi.org/10.5281/zenodo.21843235) [![CI](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml/badge.svg)](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml)
 
 CoderDrift is a Python package for auditing whether annotation disagreement
 changes over annotation order. It supports nominal and ordinal multi-rater
@@ -22,11 +22,23 @@ external reference is treated as fallible rather than ground truth.
 CoderDrift supports Python 3.12 through 3.14 and uses a locked `uv`
 environment.
 
+### Stable / reproducible install
+
 ```bash
-git clone https://github.com/ecylmz/CoderDrift.git
+git clone --branch v1.0.0 --depth 1 https://github.com/ecylmz/CoderDrift.git
 cd CoderDrift
 uv sync --frozen
 uv run coderdrift version
+```
+
+The version command should report CoderDrift 1.0.0.
+
+### Development checkout
+
+For development against the latest `main` branch:
+
+```bash
+git clone https://github.com/ecylmz/CoderDrift.git
 ```
 
 All runtime dependencies are open source and CPU-only. The package has no
