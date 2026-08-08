@@ -6,8 +6,7 @@ repository/CI refinements. The scientific implementation, built-in calibration
 profiles, locked validation evidence, and reported research results are
 unchanged.
 
-The version-specific archive DOI will be recorded after Zenodo archives the
-public v1.0.1 release.
+Archive DOI: https://doi.org/10.5281/zenodo.21855066
 
 The release includes:
 
