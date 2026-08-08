@@ -39,7 +39,7 @@ def build_manifest(
     config_bytes = json.dumps(config, sort_keys=True, separators=(",", ":")).encode()
     return {
         "schema_version": "coderdrift-run-1",
-        "software_version": "1.0.0",
+        "software_version": "1.0.1",
         "git_commit": git_commit(),
         "python": sys.version.split()[0],
         "platform": platform.platform(),

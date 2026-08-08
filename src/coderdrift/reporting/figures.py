@@ -28,7 +28,7 @@ def configure_style() -> None:
             "figure.facecolor": "white",
             "savefig.facecolor": "white",
             "svg.fonttype": "none",
-            "svg.hashsalt": "coderdrift-1.0.0",
+            "svg.hashsalt": "coderdrift-1.0.1",
             "pdf.fonttype": 42,
         }
     )

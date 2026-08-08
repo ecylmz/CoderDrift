@@ -2,10 +2,10 @@
 
 ## Install
 
-CoderDrift uses Python 3.12 or newer within the supported range and a locked `uv` environment. These commands reproduce the SoftwareX release, CoderDrift 1.0.0.
+CoderDrift uses Python 3.12 or newer within the supported range and a locked `uv` environment. These commands reproduce the SoftwareX release, CoderDrift 1.0.1.
 
 ```bash
-git clone --branch v1.0.0 --depth 1 https://github.com/ecylmz/CoderDrift.git
+git clone --branch v1.0.1 --depth 1 https://github.com/ecylmz/CoderDrift.git
 cd CoderDrift
 uv sync --frozen
 uv run coderdrift version

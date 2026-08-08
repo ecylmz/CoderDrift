@@ -1,6 +1,6 @@
 # CoderDrift
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21843235.svg)](https://doi.org/10.5281/zenodo.21843235) [![CI](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml/badge.svg)](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21843017.svg)](https://doi.org/10.5281/zenodo.21843017) [![CI](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml/badge.svg)](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml)
 
 CoderDrift is a Python package for auditing whether annotation disagreement
 changes over annotation order. It supports nominal and ordinal multi-rater
@@ -25,13 +25,13 @@ environment.
 ### Stable / reproducible install
 
 ```bash
-git clone --branch v1.0.0 --depth 1 https://github.com/ecylmz/CoderDrift.git
+git clone --branch v1.0.1 --depth 1 https://github.com/ecylmz/CoderDrift.git
 cd CoderDrift
 uv sync --frozen
 uv run coderdrift version
 ```
 
-The version command should report CoderDrift 1.0.0.
+The version command should report CoderDrift 1.0.1.
 
 ### Development checkout
 
@@ -146,6 +146,6 @@ uv run mkdocs build --strict
 
 ## Citation and license
 
-Citation metadata is provided in [`CITATION.cff`](CITATION.cff). Version 1.0.0 is
-archived at [doi:10.5281/zenodo.21843235](https://doi.org/10.5281/zenodo.21843235).
+Citation metadata is provided in [`CITATION.cff`](CITATION.cff). Version 1.0.1 is
+the current release in the [CoderDrift Zenodo archive](https://doi.org/10.5281/zenodo.21843017).
 CoderDrift is released under the [BSD 3-Clause License](LICENSE).

@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 ZIP_TIMESTAMP = (2026, 8, 7, 0, 0, 0)
 
 REPRODUCTION_ROOT_FILES = (

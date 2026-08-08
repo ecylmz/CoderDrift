@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1 - 2026-08-09
+
+- Added Python 3.14-compatible dependency selections while retaining the
+  established Python 3.12 and 3.13 pins.
+- Expanded CI to Python 3.12, 3.13, and 3.14 on Ubuntu and to Python 3.12 and
+  3.14 on macOS.
+- Clarified stable release installation and development checkout instructions.
+- Preserved the scientific implementation, v1.0 built-in profiles, locked
+  validation evidence, and reported results unchanged.
+
 ## 1.0.0 - 2026-08-07
 
 - Added canonical nominal and ordinal annotation schemas.

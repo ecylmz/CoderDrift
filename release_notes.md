@@ -1,10 +1,13 @@
-# CoderDrift 1.0.0 (canonical tag v1.0.0)
+# CoderDrift 1.0.1
 
-CoderDrift 1.0.0 is the first public software release. The repository contains
-code, documentation, synthetic examples, locked calibration evidence,
-benchmark results, and aggregate real-data results.
+CoderDrift 1.0.1 is a packaging and compatibility patch for the 1.0.0
+scientific release. It adds verified Python 3.14 dependency compatibility and
+repository/CI refinements. The scientific implementation, built-in calibration
+profiles, locked validation evidence, and reported research results are
+unchanged.
 
-Archive DOI: https://doi.org/10.5281/zenodo.21843235
+The version-specific archive DOI will be recorded after Zenodo archives the
+public v1.0.1 release.
 
 The release includes:
 
