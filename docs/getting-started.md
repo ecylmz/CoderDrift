@@ -12,8 +12,8 @@ uv sync --frozen
 uv run coderdrift version
 ```
 
-The command should report `1.1.0`. Its archive DOI is pending. The preceding
-release remains archived as `v1.0.1` at `doi:10.5281/zenodo.21855066`.
+The command should report `1.1.0`. This exact release is archived at
+`doi:10.5281/zenodo.22165191`.
 
 ## Run the bundled examples
 

@@ -1,6 +1,6 @@
 # CoderDrift
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21855066.svg)](https://doi.org/10.5281/zenodo.21855066) [![CI](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml/badge.svg)](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22165191.svg)](https://doi.org/10.5281/zenodo.22165191) [![CI](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml/badge.svg)](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml)
 
 **Temporal Reliability Auditing in Human Annotation Studies**
 
@@ -38,9 +38,9 @@ uv sync --frozen
 uv run coderdrift version
 ```
 
-The development version command should report CoderDrift 1.1.0. The v1.1.0
-archive DOI is pending; the v1.0.1 DOI badge above remains the latest archived
-version until the new release is deposited.
+The development version command should report CoderDrift 1.1.0. The immutable
+v1.1.0 release is archived at
+[doi:10.5281/zenodo.22165191](https://doi.org/10.5281/zenodo.22165191).
 
 Python 3.12, 3.13, and 3.14 are supported. CoderDrift uses CPU-only open-source
 dependencies and has no telemetry or hosted-service requirement.
@@ -126,6 +126,5 @@ BSD-3-Clause. Dataset terms remain those of their original providers.
 
 ## Citation
 
-Use the metadata in [`CITATION.cff`](CITATION.cff). The 1.1.0 archive DOI is
-pending. The preceding version 1.0.1 is archived at
-[doi:10.5281/zenodo.21855066](https://doi.org/10.5281/zenodo.21855066).
+Use the metadata in [`CITATION.cff`](CITATION.cff). Version 1.1.0 is archived
+at [doi:10.5281/zenodo.22165191](https://doi.org/10.5281/zenodo.22165191).

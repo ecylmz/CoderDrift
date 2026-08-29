@@ -4,8 +4,7 @@ CoderDrift 1.1.0 adds a genuinely design-aware prospective calibration
 workflow, a prespecified robustness benchmark, and structure-preserving
 semi-synthetic validation. Existing v1.0.x built-in profile parameters,
 locked evidence, and observational results remain unchanged. The v1.1.0
-archive DOI is pending; the preceding v1.0.1 release remains archived at
-https://doi.org/10.5281/zenodo.21855066.
+release is archived at https://doi.org/10.5281/zenodo.22165191.
 
 The release includes:
 
