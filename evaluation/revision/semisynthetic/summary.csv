@@ -1,0 +1,7 @@
+scenario_id,change_shape,change_locations,effect_size,replications,eligible_sequences,injected_sequences,sequence_evaluations,raw_recall,support_qualified_recall,median_normalized_location_error,q25_normalized_location_error,q75_normalized_location_error,failure_or_no_detection_count,sequence_false_alert_rate,family_monte_carlo_false_alert_rate,family_one_sided_cp_upper_95
+abrupt_025,abrupt,[0.25],0.3,50,64,50,50,0.9,0.9,0.01240694789081886,0.005780346820809248,0.03133903133903134,5,,,
+abrupt_050,abrupt,[0.5],0.3,50,64,50,50,0.98,0.98,0.012461059190031152,0.0038240917782026767,0.03237410071942446,1,,,
+abrupt_075,abrupt,[0.75],0.3,50,64,50,50,0.74,0.74,0.009732360097323601,0.0038240917782026767,0.0326975476839237,13,,,
+gradual_050,gradual,[0.5],0.3,50,64,50,50,0.8,0.8,,,,10,,,
+no_injection,stable,[],0.0,50,64,0,3200,,,,,,0,0.0,0.0,0.05815507911697225
+two_change_025_075,multiple,"[0.25, 0.75]",0.3,50,64,50,50,0.64,0.4,0.007995588640749932,0.003654671846248211,0.01451916651479254,18,,,

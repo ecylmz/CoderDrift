@@ -1,0 +1,75 @@
+profile_id: custom_rotating_nominal_v1_1
+profile_version: 1.1.0
+dataset_role: custom_rotating_nominal
+label_type: nominal
+label_order: ["no", "yes"]
+evidence_channel: peer
+metric: mean nominal disagreement with overlapping peers
+assignment_design: rotating 12-coder peer pool with partial item overlap
+primary_dimension: label
+minimum_sequence_length: 250
+family_size: 8
+penalty_candidates: [0.03, 0.06, 0.10, 0.20]
+practical_effect_threshold: 0.04
+support_threshold: 0.60
+development_replicates: 100
+locked_replicates: 200
+family_false_alert_target: 0.05
+sequence_false_alert_target: 0.05
+minimum_recall: 0.70
+support_replicates: 50
+development_seed_namespace: 3100000829000000000
+locked_seed_namespace: 4100000829000000000
+output_dir: evaluation/revision/custom_calibration
+register_profile: true
+simulation_design:
+  sequence_lengths: [320]
+  baseline_error_probability: 0.12
+  label_probabilities: [0.58, 0.42]
+  assignment:
+    structure: rotating_overlap
+    mean_peer_count: 3
+    peer_pool_size: 12
+    overlap_probability: 0.55
+    late_overlap_probability: 0.55
+  missingness:
+    structure: mcar
+    probability: 0.03
+    late_probability: 0.03
+  heterogeneity:
+    item_difficulty_sd: 0.03
+    target_coder_sd: 0.02
+    peer_coder_sd: 0.03
+  dependence:
+    structure: local_block
+    rho: 0.25
+    block_length: 5
+  composition:
+    item_composition: stable
+    coder_composition: stable
+validation_scenarios:
+  - scenario_id: stable_null
+    sequence_length: 320
+    change_shape: stable
+    change_locations: []
+    effect_size: 0.0
+  - scenario_id: abrupt_025_location_030
+    sequence_length: 320
+    change_shape: abrupt
+    change_locations: [0.25]
+    effect_size: 0.30
+  - scenario_id: abrupt_050_location_025
+    sequence_length: 320
+    change_shape: abrupt
+    change_locations: [0.50]
+    effect_size: 0.25
+  - scenario_id: abrupt_050_location_035
+    sequence_length: 320
+    change_shape: abrupt
+    change_locations: [0.50]
+    effect_size: 0.35
+  - scenario_id: abrupt_075_location_030
+    sequence_length: 320
+    change_shape: abrupt
+    change_locations: [0.75]
+    effect_size: 0.30

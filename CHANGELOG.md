@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1.0 - 2026-08-29
+
+- Added a design-aware prospective calibration generator covering stable,
+  abrupt, gradual, multiple-change, dependence, missingness/overlap,
+  heterogeneity, composition, and fallible-reference assumptions.
+- Added immutable design-domain and provenance metadata plus exact
+  compatibility checks for user-created profiles.
+- Added a fail-closed custom calibration example whose locked failure is
+  retained without retuning or profile creation.
+- Added a 27-scenario frozen-policy robustness benchmark and a
+  structure-preserving MultiPref semi-synthetic validation.
+- Clarified throughout that family bounds are simulation-conditional Monte
+  Carlo statements, not distribution-free family-wise error guarantees.
+- Preserved all v1.0.x built-in profiles and historical scientific artifacts.
+
 ## 1.0.1 - 2026-08-09
 
 - Added Python 3.14-compatible dependency selections while retaining the
@@ -22,3 +37,5 @@
   demonstrations.
 - Added deterministic audit bundles, self-contained HTML, vector figures,
   documentation, examples, and validated Zenodo metadata.
+- Kept manuscript materials and manuscript-only producers outside the public
+  software release.

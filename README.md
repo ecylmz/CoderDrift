@@ -2,150 +2,130 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21855066.svg)](https://doi.org/10.5281/zenodo.21855066) [![CI](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml/badge.svg)](https://github.com/ecylmz/CoderDrift/actions/workflows/ci.yml)
 
-CoderDrift is a Python package for auditing whether annotation disagreement
-changes over annotation order. It supports nominal and ordinal multi-rater
-data, leave-one-out peer comparisons, and declared external references.
+**Temporal Reliability Auditing in Human Annotation Studies**
 
-The software keeps three kinds of evidence separate:
-
-- **Descriptive:** agreement, workload, batch, and rolling profiles.
-- **Exploratory:** change-point candidates that do not carry a primary claim.
-- **Calibrated primary:** profile-compatible candidates that also satisfy
-  eligibility, practical-effect, support, and multiplicity requirements.
+CoderDrift is a design-aware Python workflow for checking whether nominal or
+ordinal annotation reliability remains stable over annotation order. It keeps
+descriptive profiles, exploratory change-point candidates, and calibrated
+primary alerts separate. Primary labels are available only when a dataset and
+evidence channel match a prospectively locked calibration profile.
 
 CoderDrift does not diagnose fatigue, negligence, bias, or individual coder
-deterioration. Peer results are relative to the observed peer group, and an
-external reference is treated as fallible rather than ground truth.
+deterioration. Peer evidence is relative to available overlapping coders, and
+external references are treated as fallible.
 
 ## Installation
 
-CoderDrift supports Python 3.12 through 3.14 and uses a locked `uv`
-environment.
-
-### Stable / reproducible install
+### Stable release install
 
 ```bash
-git clone --branch v1.0.1 --depth 1 https://github.com/ecylmz/CoderDrift.git
+git clone --branch v1.1.0 --depth 1 https://github.com/ecylmz/CoderDrift.git
 cd CoderDrift
 uv sync --frozen
 uv run coderdrift version
 ```
 
-The version command should report CoderDrift 1.0.1.
+The version command reports CoderDrift 1.1.0.
 
 ### Development checkout
 
-For development against the latest `main` branch:
+For the latest development state on `main`:
 
 ```bash
 git clone https://github.com/ecylmz/CoderDrift.git
+cd CoderDrift
+uv sync --frozen
+uv run coderdrift version
 ```
 
-All runtime dependencies are open source and CPU-only. The package has no
-telemetry, hosted service, or proprietary component.
+The development version command should report CoderDrift 1.1.0. The v1.1.0
+archive DOI is pending; the v1.0.1 DOI badge above remains the latest archived
+version until the new release is deposited.
 
-## Quick start
+Python 3.12, 3.13, and 3.14 are supported. CoderDrift uses CPU-only open-source
+dependencies and has no telemetry or hosted-service requirement.
 
-Run the bundled nominal example:
+## Minimal use
 
 ```bash
 uv run coderdrift validate configs/examples/nominal_descriptive.yml
 uv run coderdrift audit configs/examples/nominal_descriptive.yml
 ```
 
-Run the ordinal exploratory example:
+Audit bundles contain validated configuration, eligibility decisions, static
+and temporal summaries, change candidates, simulation-conditional family
+records, stability regions, warnings, provenance, self-contained HTML, and
+vector figures.
 
-```bash
-uv run coderdrift audit configs/examples/ordinal_exploratory.yml
-```
+## Evidence modes
 
-Each audit writes a deterministic bundle to the configured `output_dir`. The
-bundle includes `report.html`, `manifest.json`, `eligibility.csv`, temporal
-profiles, change candidates, multiplicity records, support regions, warnings,
-and SVG figures. Read `eligibility.csv` before interpreting any candidate as
-primary evidence.
+- **Descriptive:** static, batch, and rolling profiles; no primary alert.
+- **Exploratory:** PELT candidates with explicit unsupported-condition labels.
+- **Calibrated primary:** requires a compatible immutable profile, eligible
+  length and family, practical effect, support qualification, and applicable
+  family false-alert calibration under its declared null generator.
 
-## Input data
+The built-in profiles are intentionally narrow: MultiPref `overall` peer
+evidence at `n >= 250`, WebCrowd25K binary-reference evidence at `n >= 250`,
+and WebCrowd25K four-level peer evidence at `n >= 500`.
 
-Each row represents one coder-item-dimension decision. Required fields are
-`item_id`, `coder_id`, `label`, and the configured ordering field. Within a
-dimension, coder-item pairs and per-coder order values must be unique.
+CoderDrift does not provide distribution-free FWER control for arbitrary real
+datasets. A new design must prospectively declare and validate its own null DGP;
+incompatible or failed designs remain descriptive or exploratory.
 
-```csv
-item_id,coder_id,label,sequence,dimension
-i001,coder_a,accept,1,overall
-i001,coder_b,reject,1,overall
-```
+## Documentation
 
-Reference-channel audits additionally require one consistent reference value
-per item and an explicit declaration of the reference's provenance and
-expected fallibility. Full schema and configuration details are in the
-[getting-started guide](docs/getting-started.md) and
-[methodology guide](docs/methodology.md).
+- [Getting started](docs/getting-started.md)
+- [Methodology and interpretation](docs/methodology.md)
+- [Prospective calibration tutorial](docs/calibration.md)
+- [Data acquisition and governance](docs/data-acquisition.md)
+- [Python API](docs/api.md)
 
-## Built-in calibrated profiles
+Build the documentation locally with `uv run mkdocs build --strict`.
 
-Version 1.0 contains three deliberately narrow profiles:
+## Published validation artifacts
 
-| Dataset role | Channel | Minimum sequence | Analysis family |
-|---|---|---:|---:|
-| MultiPref overall | peer | 250 | 64 |
-| WebCrowd25K four-level labels | peer | 500 | 17 |
-| WebCrowd25K binary labels | fallible reference | 250 | 28 |
-
-These limits belong only to the named roles. A new dataset is descriptive or
-exploratory until it receives its own prospective calibration.
-
-## Included evidence and results
-
-The repository contains:
-
-- synthetic examples;
-- a locked 192-cell, 19,200-panel validation benchmark;
-- the three immutable built-in profiles;
-- aggregate MultiPref and WebCrowd25K result tables;
-- deterministic hashes and machine-readable provenance;
-- tests and complete reproduction code.
-
-Third-party raw datasets and record-level worker traces are not redistributed.
-Their provider terms continue to apply.
+The repository includes the 192-cell, 19,200-panel expanded stress benchmark,
+the accepted locked validation cells, three immutable profiles, an 81-cell
+frozen-policy robustness benchmark, a MultiPref graph-preserving semi-synthetic
+validation, and aggregate
+MultiPref and WebCrowd25K result tables. Record-level real-data audit bundles
+stay local to respect data terms and worker privacy. Manuscript materials are
+maintained separately from the public software repository.
 
 ## Reproduction
 
-The public checkout is self-verifying even when third-party datasets are not
-present:
+Third-party raw datasets are not redistributed. After lawful acquisition, run:
 
 ```bash
 uv sync --frozen
 uv run python scripts/reproduce_all.py
 ```
 
-This verifies the committed scientific artifacts and aggregate-result hashes,
-regenerates the synthetic examples, and runs the test suite. If the lawful
-third-party inputs are present in the documented local paths, the same command
-also rebuilds the real-data audits and aggregate analyses. Use
-`--rerun-benchmark` only when an explicit recomputation of all 19,200 benchmark
-panels is required.
-
-For development checks:
+Without third-party raw data, the command verifies frozen scientific inputs,
+aggregate result hashes, examples, and tests. With both lawful inputs present,
+it also rebuilds all real-data audits, tables, and figures. Expensive revision
+experiments are opt-in:
 
 ```bash
-uv run ruff check .
-uv run mypy src
-uv run pytest -q
-uv run mkdocs build --strict
+uv run python scripts/reproduce_all.py --rerun-custom-calibration
+uv run python scripts/reproduce_all.py --rerun-robustness
+uv run python scripts/reproduce_all.py --rerun-semisynthetic
 ```
 
-## Documentation
+The custom example preserves its failed locked gate and creates no primary
+profile. Robustness and semi-synthetic results evaluate frozen policies and do
+not feed profile selection.
 
-- [Getting started](docs/getting-started.md)
-- [Methodology and interpretation](docs/methodology.md)
-- [Calibration tutorial](docs/calibration.md)
-- [Data acquisition and governance](docs/data-acquisition.md)
-- [Python API](docs/api.md)
+The frozen feasibility evidence is documented in `PHASE0_REPORT.md`; all later
+execution decisions and gates are consolidated in `PROJECT_REPORT.md`.
 
-## Citation and license
+## License
 
-Citation metadata is provided in [`CITATION.cff`](CITATION.cff). Version 1.0.1 is
-archived at [doi:10.5281/zenodo.21855066](https://doi.org/10.5281/zenodo.21855066).
-CoderDrift is released under the [BSD 3-Clause License](LICENSE).
+BSD-3-Clause. Dataset terms remain those of their original providers.
+
+## Citation
+
+Use the metadata in [`CITATION.cff`](CITATION.cff). The 1.1.0 archive DOI is
+pending. The preceding version 1.0.1 is archived at
+[doi:10.5281/zenodo.21855066](https://doi.org/10.5281/zenodo.21855066).

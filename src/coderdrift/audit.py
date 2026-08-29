@@ -81,6 +81,8 @@ def audit(config: AuditConfig | str | Path) -> Path:
         "Observed temporal instability does not identify fatigue, negligence, bias, "
         "or deterioration.",
         "Peer-relative evidence is relative to available overlapping peers.",
+        "Primary family calibration is simulation-conditional on the profile's declared "
+        "null generator; it is not a distribution-free FWER guarantee.",
     ]
     if config.evidence_channel != "peer":
         warnings.append("The external reference is fallible and is not treated as ground truth.")
@@ -251,7 +253,14 @@ def audit(config: AuditConfig | str | Path) -> Path:
                 "family_definition": profile.family_definition if profile else "not applicable",
                 "family_size": len(change_frame),
                 "alert_count": int(change_frame["primary_alert"].sum()),
-                "probability_bound": profile.family_false_alert_bound if profile else None,
+                "simulation_conditional_family_bound": (
+                    profile.family_false_alert_bound if profile else None
+                ),
+                "calibration_scope": (
+                    "declared null generator; no distribution-free guarantee"
+                    if profile
+                    else "not applicable"
+                ),
             }
         ]
     )

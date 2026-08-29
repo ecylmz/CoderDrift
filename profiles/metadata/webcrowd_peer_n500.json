@@ -1,0 +1,31 @@
+{
+  "artifact_provenance": {
+    "frozen_profile_file": "profiles/webcrowd_peer_n500.json",
+    "locked_validation_source": "artifacts/phase0c/final_transport_confirmation.csv",
+    "profile_file_sha256": "ec16aa64d93d3dc5a33d0da0894f2cc0205b0c81c2437dabb8f0698457f2bffa"
+  },
+  "calibrated_null_dgp": {
+    "assignment_design": "WebCrowd25K ordered five-judgment overlap simulation",
+    "evidence_channel": "leave-one-out four-level ordinal peer discordance",
+    "null": "stable target-worker error process under the locked Phase 0C generator"
+  },
+  "dependence_assumptions": "Independent ordered item draws under the locked Phase 0C generator.",
+  "family_definition_metadata": {
+    "definition": "all 17 eligible worker sequences with at least 500 annotations",
+    "independent_monte_carlo_unit": "simulated family replicate",
+    "size": 17
+  },
+  "heterogeneity_assumptions": "Only heterogeneity represented by the locked WebCrowd25K generator is calibrated.",
+  "known_unsupported_conditions": [
+    "sequences shorter than 500",
+    "gradual drift",
+    "multiple change points",
+    "serial or local dependence",
+    "changing overlap or missingness"
+  ],
+  "overlap_missingness_assumptions": "Locked WebCrowd25K five-judgment overlap and missingness simulation assumptions.",
+  "sequence_length_domain": [500],
+  "validated_change_location_domain": [0.5],
+  "validated_change_shapes": ["single abrupt"],
+  "validated_effect_sizes": [0.3, 0.45]
+}

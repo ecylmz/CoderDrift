@@ -1,0 +1,28 @@
+scenario_id,departure_group,departure_types,change_shape,change_locations,effect_size,dependence_structure,dependence_rho,assignment_structure,overlap_probability,late_overlap_probability,missingness_structure,missing_probability,late_missing_probability,item_difficulty_sd,target_coder_sd,peer_coder_sd,item_composition,coder_composition,late_peer_error_shift
+stable_baseline,no change,no change,stable,(),0.0,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+abrupt_location_0.25,change location,abrupt; location,abrupt,"(0.25,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+abrupt_location_0.50,change location,abrupt; location,abrupt,"(0.5,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+abrupt_location_0.75,change location,abrupt; location,abrupt,"(0.75,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+gradual_location_0.25,gradual drift,gradual; location,gradual,"(0.25,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+gradual_location_0.50,gradual drift,gradual; location,gradual,"(0.5,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+gradual_location_0.75,gradual drift,gradual; location,gradual,"(0.75,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+abrupt_effect_weak,effect size,weak effect,abrupt,"(0.5,)",0.15,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+abrupt_effect_strong,effect size,strong effect,abrupt,"(0.5,)",0.45,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+multiple_effect_0.15,multiple changes,two changes; effect size,multiple,"(0.25, 0.75)",0.15,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+multiple_effect_0.30,multiple changes,two changes; effect size,multiple,"(0.25, 0.75)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+multiple_effect_0.45,multiple changes,two changes; effect size,multiple,"(0.25, 0.75)",0.45,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+dependence_moderate,dependence,moderate local dependence,abrupt,"(0.5,)",0.3,ar1,0.4,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+dependence_strong,dependence,strong local dependence,abrupt,"(0.5,)",0.3,ar1,0.7,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+reduced_overlap,missingness and overlap,reduced overlap; MCAR,abrupt,"(0.5,)",0.3,independent,0.0,rotating_overlap,0.4,0.4,mcar,0.15,0.15,0.0,0.0,0.0,stable,stable,0.0
+changing_overlap_missingness,missingness and overlap,changing overlap; increasing missingness,abrupt,"(0.5,)",0.3,independent,0.0,changing_overlap,0.8,0.35,increasing,0.02,0.25,0.0,0.0,0.0,stable,stable,0.0
+coder_heterogeneity,heterogeneity,heterogeneous coder effects,abrupt,"(0.5,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.08,0.08,stable,stable,0.0
+item_heterogeneity,heterogeneity,heterogeneous item difficulty,abrupt,"(0.5,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.08,0.0,0.0,stable,stable,0.0
+coder_item_heterogeneity,heterogeneity,heterogeneous coder and item effects,abrupt,"(0.5,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.08,0.08,0.08,stable,stable,0.0
+item_composition_change,composition,varying item composition,abrupt,"(0.5,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,changing,stable,0.0
+coder_composition_change,composition,varying coder composition,abrupt,"(0.5,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,changing,0.12
+item_coder_composition_change,composition,varying item and coder composition,abrupt,"(0.5,)",0.3,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,changing,changing,0.12
+stable_dependence,no-change stress,no change; moderate dependence,stable,(),0.0,ar1,0.4,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,stable,stable,0.0
+stable_changing_overlap,no-change stress,no change; changing overlap and missingness,stable,(),0.0,independent,0.0,changing_overlap,0.8,0.35,increasing,0.02,0.25,0.0,0.0,0.0,stable,stable,0.0
+stable_heterogeneity,no-change stress,no change; coder and item heterogeneity,stable,(),0.0,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.08,0.08,0.08,stable,stable,0.0
+stable_composition_change,no-change stress,no injected coder change; varying composition,stable,(),0.0,independent,0.0,rotating_overlap,0.75,0.75,none,0.0,0.0,0.0,0.0,0.0,changing,changing,0.12
+combined_realistic_stress,combined stress,gradual; dependence; changing overlap; heterogeneity; composition,gradual,"(0.35,)",0.3,ar1,0.4,changing_overlap,0.8,0.4,increasing,0.02,0.2,0.06,0.06,0.06,changing,changing,0.08

@@ -1,0 +1,15 @@
+{
+  "artifact_hashes": {
+    "calibration_config.json": "4b6c87ad6b298592fb5b42206f3a9eec05a339354284407370dbac520b3076d8",
+    "development_candidates.csv": "dca9665819fe53a53aaf00dc941cd569d084dfedc400ee44eac8b358df31df2b",
+    "development_replicates.parquet": "bee258784f739bb1c9695ed0b11d578a2c2875b0ae3230217d2ba2fc5c6f45e4",
+    "development_scenario_summary.csv": "e9adfb0bb1f64b6a2a9dd6d8153b2e04d44fb6cf2564cb4b177deb375eb20997",
+    "selection.json": "871611242956c0c67416328cbb3b095571a25ccddff2d90e72759b7c5ea39f20"
+  },
+  "automatic_retuning": false,
+  "development_seed_namespace": 3100000829000000000,
+  "locked_seed_namespace_used": false,
+  "real_temporal_outcomes_inspected": false,
+  "schema_version": "coderdrift-calibration-development-2",
+  "stage": "development calibration and candidate selection"
+}

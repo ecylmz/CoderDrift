@@ -1,0 +1,32 @@
+{
+  "artifact_provenance": {
+    "frozen_profile_file": "profiles/webcrowd_binary_reference.json",
+    "locked_validation_source": "artifacts/phase0c/final_transport_confirmation.csv",
+    "profile_file_sha256": "fba8f9f56adfb496de218d5e953da4396c32ad3af4d7665993ed768b55727cfd"
+  },
+  "calibrated_null_dgp": {
+    "assignment_design": "WebCrowd25K ordered worker simulation with fallible binary reference",
+    "evidence_channel": "binary disagreement with the declared TREC mapping",
+    "null": "stable target-worker and reference-error processes under the locked Phase 0C generator",
+    "reference_fallibility": "fallible external assessor channel represented by the locked generator"
+  },
+  "dependence_assumptions": "Independent ordered item draws under the locked Phase 0C generator.",
+  "family_definition_metadata": {
+    "definition": "all 28 eligible worker sequences with complete binary reference linkage",
+    "independent_monte_carlo_unit": "simulated family replicate",
+    "size": 28
+  },
+  "heterogeneity_assumptions": "Only heterogeneity represented by the locked WebCrowd25K reference generator is calibrated.",
+  "known_unsupported_conditions": [
+    "gradual drift",
+    "multiple change points",
+    "serial or local dependence",
+    "changing reference availability",
+    "reference-instability transport"
+  ],
+  "overlap_missingness_assumptions": "Locked WebCrowd25K reference-linkage and missingness simulation assumptions.",
+  "sequence_length_domain": [250],
+  "validated_change_location_domain": [0.5],
+  "validated_change_shapes": ["single abrupt"],
+  "validated_effect_sizes": [0.3, 0.45]
+}

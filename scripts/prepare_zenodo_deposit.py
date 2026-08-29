@@ -11,12 +11,12 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_ASSETS = (
-    "coderdrift-1.0.1-py3-none-any.whl",
-    "coderdrift-1.0.1-reproduction.zip",
-    "coderdrift-1.0.1.tar.gz",
+    "coderdrift-1.1.0-py3-none-any.whl",
+    "coderdrift-1.1.0-reproduction.zip",
+    "coderdrift-1.1.0.tar.gz",
     "SHA256SUMS",
 )
-DEPOSIT_VERSION = "1.0.1"
+DEPOSIT_VERSION = "1.1.0"
 DEPOSIT_LANGUAGE = "eng"
 REQUIRED_METADATA = {
     "title",

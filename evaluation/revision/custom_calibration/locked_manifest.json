@@ -1,0 +1,16 @@
+{
+  "artifact_hashes": {
+    "calibration_config.json": "4b6c87ad6b298592fb5b42206f3a9eec05a339354284407370dbac520b3076d8",
+    "development_manifest.json": "71464e60c763870ada02adab3900223bfaade53e3711b8402dac5e72e4aeae1c",
+    "locked_replicates.parquet": "f523ec9ecb5262eeaad90e1c610d1dd50376c9b189831d169052f530a2de650d",
+    "locked_scenario_summary.csv": "f2cbe81aaed030e87591b84ae08c351e9103a335c838f50ffe16de5343537060",
+    "locked_validation.json": "e849473491e288f2fa590e6224af1cd81fcd1934f5e888fac36e666ff6eb96dd",
+    "selection.json": "871611242956c0c67416328cbb3b095571a25ccddff2d90e72759b7c5ea39f20"
+  },
+  "automatic_retuning": false,
+  "development_seed_namespace_used": false,
+  "gate_pass": false,
+  "locked_seed_namespace": 4100000829000000000,
+  "real_temporal_outcomes_inspected": false,
+  "schema_version": "coderdrift-calibration-locked-2"
+}

@@ -1,0 +1,9 @@
+{
+  "automatic_retuning": false,
+  "development_seed_namespace": 3100000829000000000,
+  "locked_seed_namespace_not_used": 4100000829000000000,
+  "penalty_multiplier": 0.2,
+  "real_temporal_outcomes_inspected": false,
+  "selection_rule": "largest candidate meeting the declared stable false-alert, minimum raw recall, and sequence-eligibility gates",
+  "status": "SELECTED_FOR_LOCKED_VALIDATION"
+}

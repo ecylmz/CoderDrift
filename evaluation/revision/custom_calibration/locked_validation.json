@@ -1,0 +1,23 @@
+{
+  "automatic_retuning": false,
+  "development_seed_namespace_used": false,
+  "family_alert_definition": "at least one support-qualified alert in the family",
+  "family_false_alert_target": 0.05,
+  "family_one_sided_clopper_pearson_upper_95": 0.14767524398221682,
+  "family_trials": 200,
+  "gate_pass": false,
+  "independent_monte_carlo_unit": "one complete simulated analysis family",
+  "locked_seed_namespace": 4100000829000000000,
+  "maximum_descriptive_sequence_false_alert_rate": 0.013125,
+  "minimum_support_qualified_recall": 0.96,
+  "penalty_multiplier": 0.2,
+  "raw_family_alert_rate": 0.125,
+  "raw_family_alerts": 25,
+  "real_temporal_outcomes_inspected": false,
+  "required_minimum_recall": 0.7,
+  "schema_version": "coderdrift-calibration-locked-2",
+  "sequence_false_alert_rate_target": 0.05,
+  "sequence_rate_note": "Sequence alert rates are descriptive because members share each simulated family; no sequence-level binomial confidence bound is reported.",
+  "support_qualified_family_alert_rate": 0.105,
+  "support_qualified_family_alerts": 21
+}

@@ -1,0 +1,22 @@
+{
+  "artifact_hashes": {
+    "evaluation/revision/semisynthetic/config.yml": "122243eac271207be083f69612de719839d31c6df80f8aeda4dba66d81a0dd04",
+    "evaluation/revision/semisynthetic/design_summary.json": "510a81f884ab39acafdac24ae5deb02fe1a1e16cd8fecb114fe39a54c2faa128",
+    "evaluation/revision/semisynthetic/semisynthetic_recall.pdf": "e02e9e36b73b845894994a596cc037afb91ea7e4017767e6d007bcbc58d83d96",
+    "evaluation/revision/semisynthetic/semisynthetic_recall.svg": "30ea4cb72b9f04783c97fc1c6f2164ddbf35c4a0bf8f14ba2c37e457e131edbb",
+    "evaluation/revision/semisynthetic/sequence_results.parquet": "34d9521f87435534d5b785f9f75ea5930e03394e4294ed60700ede5d39fa8972",
+    "evaluation/revision/semisynthetic/summary.csv": "ede29d0f5628ab74bfe91421b9a08035fddda6ad820b551ff0f5ca5418f4c7fe"
+  },
+  "assignment_graph_source": "local prepared MultiPref structure",
+  "development_or_locked_calibration_seeds_used": false,
+  "injection_ground_truth": "one target sequence per changed replicate",
+  "metric_definitions": {
+    "family_false_alert": "at least one support-qualified alert in the no-injection family",
+    "gradual_location": "not reported because there is no exact breakpoint",
+    "multiple_change_location": "distance to the nearest injected change"
+  },
+  "profile_parameters_retuned": false,
+  "raw_third_party_data_committed": false,
+  "schema_version": "coderdrift-semisynthetic-1",
+  "seed_namespace": 6100000829000000000
+}

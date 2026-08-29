@@ -1,0 +1,39 @@
+schema_version: coderdrift-semisynthetic-1
+source: data/derived/multipref_canonical.parquet
+source_metadata: data/derived/multipref_metadata.json
+output_dir: evaluation/revision/semisynthetic
+seed_namespace: 6100000829000000000
+replications_per_scenario: 50
+profile_id: multipref_overall_peer
+dimension: overall
+baseline_error_probability: 0.12
+injection_effect_size: 0.30
+item_difficulty_sd: 0.04
+coder_effect_sd: 0.03
+scenarios:
+  - scenario_id: no_injection
+    change_shape: stable
+    change_locations: []
+  - scenario_id: abrupt_025
+    change_shape: abrupt
+    change_locations: [0.25]
+  - scenario_id: abrupt_050
+    change_shape: abrupt
+    change_locations: [0.50]
+  - scenario_id: abrupt_075
+    change_shape: abrupt
+    change_locations: [0.75]
+  - scenario_id: gradual_050
+    change_shape: gradual
+    change_locations: [0.50]
+  - scenario_id: two_change_025_075
+    change_shape: multiple
+    change_locations: [0.25, 0.75]
+injection_rule: one eligible target sequence per changed replicate; targets cycle deterministically
+preserved_structure:
+  - item-coder assignment graph
+  - coder workloads and sequence order
+  - item overlap and missingness
+  - item category and source composition
+  - category-conditional observed label marginals
+raw_data_committed: false

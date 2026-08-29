@@ -1,0 +1,28 @@
+{
+  "artifact_hashes": {
+    "evaluation/revision/robustness/config.yml": "56f45153b264967a0d82d57c9e7a1fa130d5f3d19304c2d1a41ad15d8103ad5c",
+    "evaluation/revision/robustness/replicate_results.parquet": "9b4fbb84f3842be64ba0ce4f55cea564eeeed87838a2fcf14328f347de12388a",
+    "evaluation/revision/robustness/robustness_matrix.pdf": "0288a78456785bd3d149ddcc7012384a8470ade4bd7c91837435499f812e4a4f",
+    "evaluation/revision/robustness/robustness_matrix.svg": "e81ebe07c70e992c3c85444f0ff583be8e6e836d353a9e657688e21f8d55d381",
+    "evaluation/revision/robustness/scenarios.csv": "b91d348c32fab6a57c5c9c973a8c358b752538638d881c020f9427083e8e525a",
+    "evaluation/revision/robustness/summary.csv": "7ea3ecfd986e25375552686582c35c397838e6be9b8fc0623d5660e8f499569d"
+  },
+  "development_or_locked_calibration_seeds_used": false,
+  "matrix_selection": "prespecified fractional stress matrix",
+  "metric_definitions": {
+    "cp_bound": "exact one-sided 95% Clopper-Pearson bound for independent Monte Carlo family events under the scenario generator",
+    "family_false_alert": "at least one support-qualified alert in a no-change family",
+    "gradual_location": "not reported because there is no exact breakpoint",
+    "multiple_change_location": "distance to the nearest injected change"
+  },
+  "profile_ids": [
+    "multipref_overall_peer",
+    "webcrowd_peer_n500",
+    "webcrowd_binary_reference"
+  ],
+  "profile_parameters_retuned": false,
+  "replications_per_scenario": 40,
+  "scenario_count": 27,
+  "schema_version": "coderdrift-robustness-1",
+  "seed_namespace": 5100000829000000000
+}

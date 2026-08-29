@@ -1,0 +1,11 @@
+schema_version: coderdrift-robustness-1
+output_dir: evaluation/revision/robustness
+seed_namespace: 5100000829000000000
+replications_per_scenario: 40
+workers: 8
+profile_ids:
+  - multipref_overall_peer
+  - webcrowd_peer_n500
+  - webcrowd_binary_reference
+policy_rule: frozen profile parameters; no selection or retuning
+matrix_rule: prespecified fractional stress matrix covering every Reviewer 1 departure class

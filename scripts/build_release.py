@@ -11,8 +11,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
-VERSION = "1.0.1"
-ZIP_TIMESTAMP = (2026, 8, 7, 0, 0, 0)
+VERSION = "1.1.0"
+ZIP_TIMESTAMP = (2026, 8, 29, 0, 0, 0)
 
 REPRODUCTION_ROOT_FILES = (
     ".python-version",
@@ -54,6 +54,10 @@ FORBIDDEN_PARTS = {
     "secondary_truthful",
 }
 FORBIDDEN_SUFFIXES = {".aux", ".bbl", ".blg", ".log", ".out", ".pyc", ".spl"}
+FORBIDDEN_RELATIVE_PATHS = {
+    "scripts/build_manuscript_assets.py",
+    "scripts/build_paper_figures.py",
+}
 
 
 def is_public_file(path: Path) -> bool:
@@ -61,6 +65,7 @@ def is_public_file(path: Path) -> bool:
     return (
         path.is_file()
         and not FORBIDDEN_PARTS.intersection(relative.parts)
+        and relative.as_posix() not in FORBIDDEN_RELATIVE_PATHS
         and path.suffix not in FORBIDDEN_SUFFIXES
     )
 

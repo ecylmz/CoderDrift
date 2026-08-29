@@ -1,0 +1,31 @@
+{
+  "artifact_provenance": {
+    "frozen_profile_file": "profiles/multipref_overall_peer.json",
+    "locked_validation_source": "artifacts/phase0b/transport_performance.csv",
+    "profile_file_sha256": "ec8740cd9a2a05b89216a98306e0723526fbe92fd6518cfc2cb86dc4a1a7afa6"
+  },
+  "calibrated_null_dgp": {
+    "assignment_design": "MultiPref four-rater repeated-comparison simulation",
+    "evidence_channel": "leave-one-out ordinal peer discordance",
+    "null": "stable target-coder error process under the locked Phase 0B generator"
+  },
+  "dependence_assumptions": "Independent ordered item draws under the locked Phase 0B generator.",
+  "family_definition_metadata": {
+    "definition": "all 64 eligible overall evaluator sequences",
+    "independent_monte_carlo_unit": "simulated family replicate",
+    "size": 64
+  },
+  "heterogeneity_assumptions": "Only heterogeneity represented by the locked MultiPref generator is calibrated.",
+  "known_unsupported_conditions": [
+    "gradual drift",
+    "multiple change points",
+    "serial or local dependence",
+    "changing overlap or missingness",
+    "transport to other label dimensions"
+  ],
+  "overlap_missingness_assumptions": "Locked MultiPref four-rater overlap and missingness simulation assumptions.",
+  "sequence_length_domain": [250],
+  "validated_change_location_domain": [0.5],
+  "validated_change_shapes": ["single abrupt"],
+  "validated_effect_sizes": [0.3, 0.45]
+}

@@ -7,6 +7,12 @@ from dataclasses import asdict, dataclass
 from coderdrift.calibration.profile import CalibrationProfile
 from coderdrift.config import AuditConfig
 
+BUILTIN_PROFILE_IDS = {
+    "multipref_overall_peer",
+    "webcrowd_binary_reference",
+    "webcrowd_peer_n500",
+}
+
 
 @dataclass(frozen=True)
 class EligibilityResult:
@@ -56,6 +62,12 @@ def evaluate_eligibility(
             "family membership": family_member,
             "minimum sequence length": n >= profile.minimum_sequence_length,
         }
+        if profile.profile_id not in BUILTIN_PROFILE_IDS:
+            checks["declared simulation design"] = (
+                config.simulation_design is not None
+                and profile.calibrated_null_dgp
+                == config.simulation_design.model_dump(mode="json")
+            )
         for name, passed in checks.items():
             if not passed:
                 reasons.append(f"incompatible {name}")

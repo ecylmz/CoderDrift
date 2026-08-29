@@ -1,0 +1,5 @@
+penalty_multiplier,maximum_stable_false_alert_rate,minimum_changed_raw_recall,minimum_eligibility_rate
+0.03,0.98,1.0,1.0
+0.06,0.74,1.0,1.0
+0.1,0.19,1.0,1.0
+0.2,0.04,0.97,1.0

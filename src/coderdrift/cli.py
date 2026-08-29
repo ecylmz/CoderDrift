@@ -18,6 +18,8 @@ from coderdrift.io.multipref import prepare_multipref
 from coderdrift.io.webcrowd25k import prepare_webcrowd25k
 from coderdrift.schema import AnnotationDataset
 from coderdrift.simulation.benchmark import run_benchmark
+from coderdrift.simulation.robustness_benchmark import run_robustness_benchmark
+from coderdrift.simulation.semisynthetic import run_semisynthetic_validation
 
 app = typer.Typer(no_args_is_help=True, help="Design-aware temporal reliability auditing.")
 profiles_app = typer.Typer(no_args_is_help=True)
@@ -66,6 +68,16 @@ def lock_profile_command(calibration_run: Path) -> None:
 @app.command("benchmark")
 def benchmark_command(config_path: Path) -> None:
     typer.echo(str(run_benchmark(config_path)))
+
+
+@app.command("benchmark-robustness")
+def benchmark_robustness_command(config_path: Path) -> None:
+    typer.echo(str(run_robustness_benchmark(config_path)))
+
+
+@app.command("validate-semisynthetic")
+def validate_semisynthetic_command(config_path: Path) -> None:
+    typer.echo(str(run_semisynthetic_validation(config_path)))
 
 
 @app.command("report")
